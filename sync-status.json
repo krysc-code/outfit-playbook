@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "krysc-code/outfit-playbook",
-  "visibility": "private",
-  "preparedAt": "2026-12-11T04:06:56.574Z",
+  "visibility": "public",
+  "preparedAt": "2026-12-11T04:30:45.109Z",
   "latestIssue": "2026-12-11",
   "issueDates": [
     "2026-12-10",
@@ -11,16 +11,16 @@
   "lookCount": 20,
   "files": {
     "CONTENT_GUIDE.md": {
-      "sha256": "95e8d9b279c6bb39d1f0acd613e6fe61ebb0a17efca3ed2ddf2ba637681fb526",
-      "bytes": 2961
+      "sha256": "86f52bb38e0a2b0a0c69ad3ef026d5501affc9c39d2e9cce8a93f95c5cc9a5ab",
+      "bytes": 3019
     },
     "README.md": {
-      "sha256": "f71d5d61484f8fbbfb9173b465082e7fbf67c2dc5d94be0dfb02613cc68159ac",
-      "bytes": 2680
+      "sha256": "9dfa04f5eb64c92c77ca208a8e6eed768c34230d8bab688c68b74257d43374cc",
+      "bytes": 2853
     },
     "WORKBUDDY.md": {
-      "sha256": "af63ea931552a4bacaab51929058eda7f89eded6b100a42a5b30d31a0102389b",
-      "bytes": 1609
+      "sha256": "3868ba2408e19a41e5ea124abb7b92dd0a4990cca956dd844277249607cb38f6",
+      "bytes": 1880
     },
     "index.html": {
       "sha256": "e2eb799e5bc0bac48ade8f24e63968ef6565cf2840f1f7ce2533115d7ff83b56",
@@ -111,8 +111,8 @@
       "bytes": 189677
     },
     "outfit-source.zip": {
-      "sha256": "a9ab2719f2dad3d56050423b9b6905ba82cac0304f5073356fa6673ee48e94e9",
-      "bytes": 60618
+      "sha256": "d714e911f9d7ffc7e57f7cb690877963c12148826bca3158ef12b1c330431762",
+      "bytes": 60871
     }
   }
 }
