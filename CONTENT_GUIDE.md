@@ -26,4 +26,4 @@
 
 运行 `npm run build` 和 `npm run check`，预览新一期，确认图片、筛选、详情与海报生成正常后，提交内容、图片和根目录 `index.html`。不要提交密码、API Key、私人后台配置或本机凭据。
 
-用户于 2026-12-11 明确要求 GitHub 仓库公开可见，后续保持 Public，不自动恢复为私有。原有私有网站权限保持不变，本流程不启用 GitHub Pages。每日 11:40（Asia/Shanghai）的调度由现有自动化执行，先更新原有网站并核验，再生成 GitHub 分文件版本与最新源码包并保存。不能仅靠静态页面实现定时内容生成。GitHub 同步成功不等于 WorkBuddy 独立网站发布成功，各目的地分别核验。
+用户于 2026-12-11 明确授权公开仓库与 GitHub Pages 在线体验，后续保持 Public。原有私有网站权限保持不变。保留 `.github/workflows/pages.yml`，Pages 来源为 GitHub Actions；不要删除或禁用工作流。每日 11:40（Asia/Shanghai）由现有自动化开始生成，先更新原有网站并核验，再生成 GitHub 分文件版本与最新源码包并同步。等待发布工作流成功，读取 https://krysc-code.github.io/outfit-playbook/version.json 核对提交、最新日期、历史日期和套数，再检查线上图片与历史切换。分别记录内容生成、仓库同步与 Pages 发布的结果；不能仅靠静态页面实现定时内容生成，另一个 WorkBuddy 托管站点仍需单独核验。

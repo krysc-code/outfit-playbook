@@ -1,26 +1,49 @@
-# 穿搭游乐场
+# ✳ 穿搭游乐场
 
-手机友好的穿搭资料库：按推荐日期、风格、场景和单品筛选；阅读搭配、面料与适配解读；切换三种海报风格并生成手机海报。
+每天十套穿搭，把喜欢的风格变成可以借鉴的搭配。手机和电脑都能浏览，按日期、风格、场景和单品筛选，阅读面料与适配解读，还能生成手机海报。
 
-用户于 2026-12-11 明确要求将本仓库设为 **Public**；仓库中的图片、解读、个性化建议和源码可公开查看。未启用 GitHub Pages，原有私有网页的访问权限保持不变。每日内容由现有任务在北京时间 **11:40** 生成，先更新原有网页，核验后同步到本仓库。最新同步内容与文件清单见 `sync-status.json`。任务运行时需要电脑和已登录的浏览器可用；此仓库本身不会生成内容。
+## [↗ 立即在线体验](https://krysc-code.github.io/outfit-playbook/)
 
-## 查看最新版
+无需下载或登录，点击上面的入口即可打开网页。
 
-在 GitHub 的 Code 菜单选择 Download ZIP，解压后打开根目录 `index.html`。图片位于同目录的 `media-日期-文件名` 文件中，请保留相对位置。GitHub 页面中打开 HTML 文件只会显示源码。
+[![网站发布状态](https://github.com/krysc-code/outfit-playbook/actions/workflows/pages.yml/badge.svg)](https://github.com/krysc-code/outfit-playbook/actions/workflows/pages.yml)
 
-直接打开文件可浏览内容；生成海报请通过本地 HTTP 预览（如在目录运行 `python3 -m http.server 5181` 后访问 `http://localhost:5181`），或使用下面构建出的单文件版，避免浏览器对本地图片导出的限制。
+[全部穿搭](https://krysc-code.github.io/outfit-playbook/) · [牛仔裤灵感](https://krysc-code.github.io/outfit-playbook/#/?item=%E7%89%9B%E4%BB%94%E8%A3%A4&section=library) · [每日海报日历](https://krysc-code.github.io/outfit-playbook/#/?section=archive)
 
-每天与每套都有独立路由，例：`#/issue/2026-12-10`、`#/look/2026-12-10-01`。日期、风格、场景和关键词筛选会随内容更新，历史期数保留。
+<a href="https://krysc-code.github.io/outfit-playbook/#/look/2026-12-11-01"><img src="media-2026-12-11-look-01.jpg" width="230" alt="绗缝小方格，遇见软针织：点击查看完整解读"></a>
+<a href="https://krysc-code.github.io/outfit-playbook/#/look/2026-12-11-02"><img src="media-2026-12-11-look-02.jpg" width="230" alt="一块亮蓝，撑起软绒与牛仔：点击查看完整解读"></a>
 
-`outfit-source.zip` 是与当前网页配套的最新源码，包含完整内容数据、界面与构建脚本。`outfit-playbook-workbuddy.zip` 是 2026-12-10 首期的单文件交付存档，不作为每日最新版；后续以仓库根目录和 `outfit-source.zip` 为准。
+图片来源：[ELLE Korea / @holliemercedes](https://www.elle.co.kr/article/1914404)、[CLASSY. / 摄影川﨑一貴，模特上西星来](https://classy-online.jp/fashion/574274/)。点击图片可阅读对应搭配。
 
-## 交给 WorkBuddy
+## 可以怎么玩
 
-把本仓库交给 WorkBuddy，并让它阅读 `WORKBUDDY.md`。仓库已按用户要求公开，可直接读取最新版。WorkBuddy 如需独立托管网站，仍需按用户的发布指令配置拉取与发布步骤；本任务负责更新原有私有页面及 GitHub，仓库公开本身不代表网站已部署。
+- 每日海报：选择日期时同时看到主题，旧期数持续保留。
+- 找穿搭：组合日期、风格、场景、单品筛选，也能搜索“牛仔裤”。
+- 学搭配：阅读比例、层次、配色、材质和个人适配建议。
+- 做海报：切换杂志、拼贴和运动三种版式，生成手机海报。
+- 分享单套：每期与每套都有独立链接，刷新后仍能打开。
+
+## 每日更新与发布
+
+现有内容任务在北京时间 **11:40** 开始生成当天十套，保留所有历史内容。完成检查并同步到本仓库后，GitHub Actions 自动发布到同一个在线地址。
+
+生成内容仍由现有任务完成，需要其运行环境和授权可用。GitHub Pages 负责展示与发布；11:40 是任务开始时间，不保证该分钟内完成。
+
+[查看发布进度](https://github.com/krysc-code/outfit-playbook/actions/workflows/pages.yml) · [查看线上内容版本](https://krysc-code.github.io/outfit-playbook/version.json) · [查看同步清单](sync-status.json)
+
+发布流程会核对网页、图片与清单的文件哈希，缺少图片或校验失败时停止发布，保留上一个成功版本。线上 version.json 记录实际发布的提交、最新日期与总套数。
+
+## 下载或交给 WorkBuddy
+
+在 Code 菜单选择 Download ZIP，保留根目录 index.html 和所有 media-* 图片的相对位置。可在解压目录运行 `python3 -m http.server 5181`，再打开 http://localhost:5181，完整体验海报导出。
+
+outfit-source.zip 是当前源码与完整内容数据；图片从仓库根目录还原。outfit-playbook-workbuddy.zip 为 2026-12-10 首期存档，后续以仓库根目录和最新源码包为准。
+
+让 WorkBuddy 阅读 [WORKBUDDY.md](WORKBUDDY.md)。已配置 GitHub Pages 自动发布；另一个 WorkBuddy 托管站点若需要使用，仍须单独配置。
 
 ## 修改源码
 
-把 `outfit-source.zip` 解压到仓库下载目录，进入新生成的 `outfit-playbook/` 文件夹。Node.js 需为 22.13 或更新版本：
+将 outfit-source.zip 解压到仓库下载目录，进入生成的 outfit-playbook/，使用 Node.js 22.13 或更新版本：
 
 ```sh
 npm ci
@@ -30,11 +53,12 @@ npm run check
 npm run preview
 ```
 
-`restore-assets` 从上级仓库目录还原图片；`build` 生成包含图片的独立 `index.html`。分文件同步版由 `npm run sync:prepare` 生成，不把全部历史图片反复嵌入一个不断增大的文件。
+- src/：界面、筛选、路由与海报绘制。
+- data/YYYY-MM-DD.json：每期完整内容，保留旧日期。
+- assets/YYYY-MM-DD/：还原后的原图和补全示意。
+- .github/workflows/pages.yml：GitHub Pages 发布流程，部署根目录网页与图片。
+- [CONTENT_GUIDE.md](CONTENT_GUIDE.md)：每日内容要求。
 
-- `src/`：界面、筛选、路由与海报绘制。
-- `data/YYYY-MM-DD.json`：每期完整内容，保留旧日期。
-- `assets/YYYY-MM-DD/`：恢复后的原图和补全示意。
-- `CONTENT_GUIDE.md`：每日内容要求。
+`npm run sync:prepare` 生成分文件同步版及清单；将待上传文件提交到仓库根目录即可触发发布。不要删除现有 Pages 工作流。
 
-参考图附来源；AI 补全明确标注。材质分析区分图片观察与实际选材建议。未经确认的成分、品牌和上身效果不会当作已知事实。
+参考图附真实来源；AI 补全明确标注。材质解读区分图片观察与实际选材建议。用户已授权仓库和 GitHub Pages 公开；原有私有网页的访问权限保持不变。
