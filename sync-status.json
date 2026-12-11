@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "repository": "krysc-code/outfit-playbook",
+  "visibility": "private",
+  "preparedAt": "2026-12-11T03:48:06.313Z",
+  "latestIssue": "2026-12-10",
+  "issueDates": [
+    "2026-12-10"
+  ],
+  "lookCount": 10,
+  "files": {
+    "CONTENT_GUIDE.md": {
+      "sha256": "95e8d9b279c6bb39d1f0acd613e6fe61ebb0a17efca3ed2ddf2ba637681fb526",
+      "bytes": 2961
+    },
+    "README.md": {
+      "sha256": "f71d5d61484f8fbbfb9173b465082e7fbf67c2dc5d94be0dfb02613cc68159ac",
+      "bytes": 2680
+    },
+    "WORKBUDDY.md": {
+      "sha256": "af63ea931552a4bacaab51929058eda7f89eded6b100a42a5b30d31a0102389b",
+      "bytes": 1609
+    },
+    "index.html": {
+      "sha256": "6e87da9ae474dce58881b1ee3383b343a76dcd52220cbeaedbcc11ad5c4e4b7f",
+      "bytes": 263938
+    },
+    "media-2026-12-10-completed.png": {
+      "sha256": "e6bc4d12643f5b13b74ba6f575bb5ccdec7e7c087190b8ac7400298f9ef10861",
+      "bytes": 1969004
+    },
+    "media-2026-12-10-look-01.jpg": {
+      "sha256": "8ace767b61bd7e6e0b14aee5a2ea4cf54b4502fa1c6bac024f2ab9760c7f712c",
+      "bytes": 69223
+    },
+    "media-2026-12-10-look-02.jpg": {
+      "sha256": "9630dbf168f02d6784a34ee0bd327e66a3316539785ba930a5bb67b6b07cfccc",
+      "bytes": 103865
+    },
+    "media-2026-12-10-look-03.jpg": {
+      "sha256": "16860e1b63f9a30fe25bf152dd0585ae6439895b052a8d3b32b7bf59b06ad2b4",
+      "bytes": 197612
+    },
+    "media-2026-12-10-look-04.jpg": {
+      "sha256": "b0ddb45c5bdfe194b8b0fadab98cc78d2b50959b86333df4a6bcc280defc3523",
+      "bytes": 152668
+    },
+    "media-2026-12-10-look-05.jpg": {
+      "sha256": "0c3de22989e5baa860a7baf6b151a8d41c4a5f792f343e0f18d27f86c07f73e8",
+      "bytes": 145892
+    },
+    "media-2026-12-10-look-06.jpg": {
+      "sha256": "43ad3b5ec68b6371d20294b1b7e6d48c8d1b729e26c990ae0c0dc5b4e5008c9e",
+      "bytes": 109686
+    },
+    "media-2026-12-10-look-07.jpg": {
+      "sha256": "76246b97c9637aa7519a99d9171dfbf578eb00cf8def77e3e816f34a563956a1",
+      "bytes": 127051
+    },
+    "media-2026-12-10-look-08.jpg": {
+      "sha256": "6e81c4fd3047407625c9690badfaacef46a9e99a1f53e38fa7393ac494fb374d",
+      "bytes": 65701
+    },
+    "media-2026-12-10-look-09.jpg": {
+      "sha256": "b941cf7e5b9b05b07fcffdf80e8466abc0317c862aad0791c8e5e9a2b45dd6fb",
+      "bytes": 81526
+    },
+    "media-2026-12-10-look-10.jpg": {
+      "sha256": "3efc9fe7d6732bd77e418ec5a322f5d301d80cc6ecb57a37eb085c4bd887cee9",
+      "bytes": 55589
+    },
+    "outfit-source.zip": {
+      "sha256": "b3a9c3373a7fee7e597f37b2aa62e7b7da0a5093cf9410246d1392ecbaa586b6",
+      "bytes": 48025
+    }
+  }
+}
