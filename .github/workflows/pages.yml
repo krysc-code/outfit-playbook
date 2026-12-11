@@ -1,0 +1,70 @@
+name: Publish outfit website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - 'media-*'
+      - sync-status.json
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the published website
+        uses: actions/checkout@v6
+      - name: Verify and prepare website files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, json, os, re, shutil
+
+          root = Path('.')
+          manifest = json.loads((root / 'sync-status.json').read_text())
+          media_pattern = r'media-[A-Za-z0-9_.-]+\.(?:jpg|jpeg|png|webp)'
+          media = sorted(name for name in manifest['files'] if re.fullmatch(media_pattern, name))
+          if not media or manifest['lookCount'] < 10:
+              raise SystemExit('Missing outfit content or images')
+          names = ['index.html', *media]
+          output = root / '_site'
+          output.mkdir(exist_ok=True)
+          for name in names:
+              source = root / name
+              expected = manifest['files'][name]
+              data = source.read_bytes()
+              if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() != expected['sha256']:
+                  raise SystemExit(f'File does not match sync-status.json: {name}')
+              shutil.copy2(source, output / name)
+          referenced = set(re.findall(media_pattern, (root / 'index.html').read_text()))
+          if not referenced.issubset(set(media)):
+              raise SystemExit('The page references images missing from the manifest')
+          version = {key: manifest[key] for key in ['latestIssue', 'issueDates', 'lookCount', 'preparedAt']}
+          version['commit'] = os.environ['GITHUB_SHA']
+          (output / 'version.json').write_text(json.dumps(version, ensure_ascii=False, indent=2) + '\n')
+          (output / '.nojekyll').touch()
+          print(f"Verified {manifest['lookCount']} looks, {len(media)} images; latest issue {manifest['latestIssue']}")
+          PY
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
