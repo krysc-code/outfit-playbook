@@ -8,7 +8,7 @@
 
 [![网站发布状态](https://github.com/krysc-code/outfit-playbook/actions/workflows/pages.yml/badge.svg)](https://github.com/krysc-code/outfit-playbook/actions/workflows/pages.yml)
 
-[全部穿搭](https://krysc-code.github.io/outfit-playbook/) · [牛仔裤灵感](https://krysc-code.github.io/outfit-playbook/#/?item=%E7%89%9B%E4%BB%94%E8%A3%A4&section=library) · [每日海报日历](https://krysc-code.github.io/outfit-playbook/#/?section=archive)
+[灵感库](https://krysc-code.github.io/outfit-playbook/#/?section=library) · [只看喜欢](https://krysc-code.github.io/outfit-playbook/#/?liked=1&section=library) · [金句收藏夹](https://krysc-code.github.io/outfit-playbook/#/saved) · [牛仔裤灵感](https://krysc-code.github.io/outfit-playbook/#/?item=%E7%89%9B%E4%BB%94%E8%A3%A4&section=library) · [往期海报](https://krysc-code.github.io/outfit-playbook/#/?section=archive)
 
 <a href="https://krysc-code.github.io/outfit-playbook/#/look/2026-12-11-01"><img src="media-2026-12-11-look-01.jpg" width="230" alt="绗缝小方格，遇见软针织：点击查看完整解读"></a>
 <a href="https://krysc-code.github.io/outfit-playbook/#/look/2026-12-11-02"><img src="media-2026-12-11-look-02.jpg" width="230" alt="一块亮蓝，撑起软绒与牛仔：点击查看完整解读"></a>
@@ -17,11 +17,13 @@
 
 ## 可以怎么玩
 
-- 每日海报：选择日期时同时看到主题，旧期数持续保留。
-- 找穿搭：组合日期、风格、场景、单品筛选，也能搜索“牛仔裤”。
-- 学搭配：阅读比例、层次、配色、材质和个人适配建议。
-- 做海报：切换杂志、拼贴和运动三种版式，生成手机海报。
-- 分享单套：每期与每套都有独立链接，刷新后仍能打开。
+- 打开每日海报，在图片上左右滑动即可循环翻看同一期的 10 套。电脑上也可以点击两侧箭头，或聚焦图片后按键盘方向键。
+- 灵感库默认展示 4 套，点「查看全部」展开。搜索、筛选、直接选一套都会查找全部匹配结果。
+- 点爱心表示喜欢，点带斜杠的爱心表示不喜欢。再点一次撤销。点「我喜欢」或「只看喜欢」回看，也可以继续筛选日期、风格、场景和单品。
+- 点「借鉴这一点」旁的「收藏」保存金句。在收藏夹点金句，就能跳回原穿搭的解读和选材建议。
+- 海报工具栏可切换三种版式、展开参考来源、下载海报或复制当前穿搭的独立链接。
+
+喜欢、不喜欢和金句收藏各自保存于当前浏览器的本地存储。清除站点数据会清除这些记录，换设备、浏览器或站点不会自动同步。公开仓库和分享链接均不包含这些个人记录。
 
 ## 每日更新与发布
 
