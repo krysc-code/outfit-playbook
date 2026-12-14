@@ -20,11 +20,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      artifact-name: ${{ steps.artifact-meta.outputs.name }}
     steps:
       - name: Check out the published website
         uses: actions/checkout@v6
@@ -61,10 +60,24 @@ jobs:
           PY
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Name this upload attempt
+        id: artifact-meta
+        run: echo "name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+          name: ${{ steps.artifact-meta.outputs.name }}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Publish to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact-name }}
