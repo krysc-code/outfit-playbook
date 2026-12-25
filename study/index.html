@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="每天 5 分钟，用真实穿搭练习配色、试色、比例和风格。28 节小课，先看图再翻开解析。">
+<meta name="theme-color" content="#fffef9"><meta name="referrer" content="no-referrer"><meta name="apple-mobile-web-app-title" content="审美练习簿">
+<meta name="color-scheme" content="light">
+<title>穿搭审美练习簿 · 28 天</title>
+<style>
+:root{--blue:#20314e;--accent:#a53e27;--secondary:#595d63;--paper:#fffef9;--edge:#dadbd4;--pale:#f2f2ed}
+*{box-sizing:border-box}
+body{margin:0;background:#ecece7;color:var(--blue);font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:810px;margin:24px auto;background:var(--paper);box-shadow:0 8px 40px #303c4810}
+header{padding:32px 6% 25px;position:relative;border-bottom:1px solid var(--edge)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:"Songti SC","Noto Serif CJK SC",STSong,serif;line-height:1.35;text-wrap:balance}
+h1{font-size:clamp(27px,5vw,38px);letter-spacing:1.4px}
+h2{font-size:clamp(23px,4.7vw,31px);letter-spacing:.04em;max-width:22em}
+header p{color:var(--secondary);font-size:14px;margin-top:6px}
+.kicker{font:600 11px/1.5 ui-monospace,monospace;color:var(--accent);letter-spacing:.16em;margin-bottom:6px}
+.fan{position:absolute;right:6%;top:28px;transform:rotate(-7deg);width:105px;height:77px}
+a,button,summary,label.switch{cursor:pointer;touch-action:manipulation}
+a{color:var(--blue);text-decoration:none}
+button{padding:7px 13px;color:var(--blue);font:inherit;font-size:14px;border:1px solid var(--edge);border-radius:6px;background:transparent;min-height:44px}
+button:hover,a:hover,summary:hover{color:var(--accent)}
+button:disabled{opacity:.4;cursor:default}
+button.filled{color:white;background:var(--blue);border-color:var(--blue)}
+:focus-visible{outline:3px solid #cc6338;outline-offset:2px}
+#tools,.line,.refs,.case,.eyebrow,footer,.navline,.buttons{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#tools{padding:0 6%;border-bottom:1px solid var(--edge);background:#f6f6f0}
+#tools button{border:0;padding:7px 0;font-weight:600}
+#progress{font-size:13px;letter-spacing:.03em}
+#menu{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px;padding:20px 6% 30px;border-bottom:1px solid var(--edge)}
+.chapter b{display:block;font-size:14px;color:var(--accent);padding:5px 0}
+.chapter a{display:flex;align-items:center;gap:14px;font-size:15px;min-height:44px;border-bottom:1px solid var(--edge)}
+.chapter span{font:13px ui-monospace,monospace;color:var(--secondary)}
+.chapter a[aria-current]{font-weight:650;color:var(--accent)}
+.chapter a.done:after{content:'✓';margin-left:auto;color:var(--accent)}
+[hidden]{display:none!important}
+#intro{margin:0 6%;color:var(--secondary);font-size:15px;padding:16px 0;border-bottom:1px solid var(--edge)}
+#intro p+p{margin-top:8px}
+article{padding:30px 6% 0}
+.eyebrow{justify-content:flex-start;gap:14px;font-weight:600;color:var(--accent);font-size:14px;margin-bottom:13px}
+.eyebrow span+span{padding-left:14px;border-left:1px solid var(--edge);color:var(--secondary);font-size:13px;font-weight:400}
+h3{font-size:16px;margin:23px 0 4px}
+h3 span{font-size:13px;font-weight:400;color:var(--secondary)}
+aside{background:var(--pale);padding:10px 18px 13px;border-radius:8px;margin-top:18px}
+.refs{font-size:13px}
+.switch{display:flex;align-items:center;gap:5px;min-height:40px}
+input{margin:0;accent-color:var(--blue);width:17px;height:17px}
+.case{padding:8px 0;border-top:1px solid #deded8;font-size:14px;gap:4px 14px}
+.when{font-size:13px;font-variant-numeric:tabular-nums;color:var(--secondary)}
+.what{flex:1;min-width:175px}
+.colors{display:flex;gap:3px;align-items:center}
+.colors i{height:26px;width:26px;display:block;border-radius:50%;box-shadow:inset 0 0 0 1px #1515190c}
+.mono .colors{filter:grayscale(1)}
+small{display:block;font-size:12px;color:var(--secondary);margin-top:5px}
+.idea{margin:18px 0;border-block:1px solid var(--edge)}
+summary{list-style:none;font-size:15px;padding:13px 0;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'＋';float:right;font-size:18px;line-height:1.4}
+details[open] summary:after{content:'−'}
+summary span{color:var(--accent)}
+.explain{padding-bottom:18px}
+.explain p:first-child{font-weight:550;margin-bottom:8px}
+.jot p{color:var(--secondary);font-size:15px}
+textarea{display:block;width:100%;font:inherit;color:var(--blue);resize:vertical;background:transparent;border:1px solid #c7cbc9;border-radius:6px;padding:12px 13px;margin-top:11px}
+.printnote{display:none;white-space:pre-wrap;overflow-wrap:anywhere}
+.navline{margin:12px 6% 0}
+#complete{display:flex;align-items:center;gap:7px;border:0;padding:0;font-weight:600}
+#complete[aria-pressed=true]{color:var(--accent)}
+#save{width:100%;font-size:12px;color:var(--secondary)}
+footer{margin-top:24px;padding:15px 6% 20px;border-top:1px solid var(--edge);font-size:13px;color:var(--secondary)}
+footer button{font-size:13px;padding:0;border:0}
+footer .buttons{gap:20px}
+#end{font-size:14px;margin:15px 6% 0;color:var(--accent)}
+@media(max-width:810px){main{margin:0;min-height:100vh}}
+@media(max-width:590px){.fan{width:68px;height:51px;top:21px}header{padding-top:19px;padding-bottom:16px}#menu{grid-template-columns:1fr}article{padding-top:20px}.case{display:grid;grid-template-columns:auto 1fr;gap:5px 10px}.what{grid-row:2;grid-column:1/3;min-width:0}.colors{justify-content:end}.colors i{width:22px;height:22px}.switch{font-size:12px}.refs{gap:4px}aside{padding:6px 12px 11px}.eyebrow{margin-bottom:10px}h3{margin-top:18px}.navline button{padding-inline:9px}.buttons{gap:6px}summary{font-size:14px}.switch{min-height:44px}#tools{gap:4px}}
+@media(max-width:360px){.fan{width:52px}.colors i{width:19px;height:19px}aside{padding-inline:9px}.refs{font-size:12px}.eyebrow{gap:8px}.eyebrow span+span{padding-left:8px}.kicker{font-size:10px}header p{font-size:13px}#tools button,#progress{font-size:13px}.navline{gap:4px}}
+@page{size:A4;margin:18mm}
+@media print{body,main{margin:0;box-shadow:none;background:white;font-size:11pt;line-height:1.55}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}header,#tools,footer,#menu,.navline,#intro,.switch,textarea,summary:after,#end{display:none!important}article,article[hidden]{display:block!important;padding:0;break-before:page}article:first-of-type{break-before:auto}.printnote{display:block;margin-top:10px;padding:7px 0;border-bottom:1px solid var(--edge)}.idea{break-inside:avoid}.mono .colors{filter:none}h2{font-size:20pt}h3{margin-top:15px}.case{display:flex}.colors i{width:20px;height:20px}}
+header a,footer a,.caption{color:var(--accent)}
+header a{display:inline-block;white-space:nowrap;margin-left:6px;font-weight:550}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-top:6px}
+figure{margin:0;min-width:0}
+figure:only-child{grid-column:1/-1;max-width:310px;width:100%;justify-self:center}
+.view{border:0;padding:0;width:100%;border-radius:5px;display:block;position:relative;background:#e8e7df;overflow:hidden}
+.view img{display:block;width:100%;height:auto;aspect-ratio:3/5;max-height:450px;object-fit:contain}
+.view i{position:absolute;bottom:6px;right:6px;background:#252932bd;color:white;border-radius:50%;width:27px;line-height:27px;font-style:normal;font-size:19px}
+article.mono img,dialog.mono img{filter:grayscale(1)}
+figcaption{padding-top:5px;line-height:1.55;overflow-wrap:anywhere}
+.caption{display:block;font-size:14px;font-weight:550;min-height:44px;margin-top:2px}
+.gallery .colors{justify-content:start;gap:4px;margin-top:6px}
+.gallery .colors i{width:clamp(16px,4vw,22px);height:clamp(16px,4vw,22px)}
+.source{font-size:12px;color:var(--secondary);margin-top:2px}
+.source summary{font-size:12px;min-height:44px;display:flex;align-items:center;gap:4px;line-height:1.4;padding:5px 0;font-weight:400}
+.source summary:after{font-size:13px}
+.source small{margin-top:0}
+.source a{display:block;padding:8px 0;text-decoration:underline}
+.photo{border-top:1px solid var(--edge)}
+.photo summary{font-size:14px;padding:10px 0}
+#veststudy .pair{font-size:14px}
+#viewer{width:min(96vw,680px);background:var(--paper);color:var(--blue);padding:0 10px 12px;border:0;border-radius:10px;max-height:94vh;max-height:94dvh}
+#viewer::backdrop{background:#0e1321da}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:7px 0;font-size:14px;gap:8px}
+.bar button{flex:none}
+#full{display:block;width:100%;max-height:78vh;max-height:78dvh;object-fit:contain}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:590px){.gallery{gap:10px}header p{font-size:13px}aside{margin-top:12px;padding-bottom:4px}.caption{font-size:13px}.when{font-size:12px}}
+@media(max-width:365px){.gallery{gap:7px}.caption{min-height:60px}header p{font-size:12px}header a{margin:0}.gallery .colors{gap:3px}#veststudy .pair{font-size:12px}}
+@media print{.view img{max-height:170px}.view i,.source,.photo,header a{display:none}.gallery{display:flex;justify-content:center}.gallery figure{width:42%}.caption{min-height:0}.gallery .colors{display:none}#veststudy svg.sketch{height:185px}article.mono img{filter:none}aside{padding:6px 12px}.idea{margin:8px 0}summary{padding:8px 0}.explain{padding-bottom:8px}}
+</style></head>
+<body><main>
+<header><div class="kicker">STYLE STUDIES　/　28 DAYS</div><h1>穿搭审美练习簿</h1>
+<p>每天 5 分钟，练习看懂一套穿搭。<a href="../" target="_blank" rel="noopener">看每日十套 ↗</a></p>
+<svg class="fan" viewBox="0 0 105 77" aria-hidden="true"><g transform="translate(19 64)"><g transform="rotate(69)"><path fill="#ad6343" d="M-10 4V-69H12V4Z"/><path fill="#f0e4ce" d="M-10 -58H12V-53H-10Z"/></g><g transform="rotate(46)"><path fill="#dec4a0" d="M-10 4V-68H12V4Z"/><path stroke="#ad6343" d="M-10 -51H12M-10 -54H12"/></g><g transform="rotate(24)"><path fill="#a9cde0" d="M-10 4V-65H12V4Z"/><path stroke="#fffef9" stroke-width="2" d="M-10 -50H12M-10 -55H12"/></g><path fill="#263550" d="M-10 4V-59H12V4Z"/><circle r="3.2" cy="-4" fill="#fffef9"/></g></svg>
+</header>
+<div id="tools" hidden><button aria-expanded="false" aria-controls="menu" id="index">课程目录 ＋</button><span id="progress" aria-live="polite"></span><button id="how" aria-expanded="false" aria-controls="intro">怎么练</button></div>
+<div id="intro"><p><b>每天先看图。</b> 用每课配图直接练习，或从「穿搭游乐场」的最新十套里另选一两套。点图可放大，点标题可回看整套穿搭，点图源可查署名。先说自己的判断，再翻开解析。</p><p><b>一次只改一处。</b> 有实物就试穿，没实物就用手指遮住图里的一处。观察有没有如你所料。两张不同照片只能提供线索，在自己身上试更容易判断。时间紧就只做第一步。</p><p><b>每七天回看一次。</b> 从目录回到做过的课。选一套没读过解析的穿搭，找出看得见的证据，预测改动，再自己试。中断几天，接着上次做就好。四周后可换一批图重练最难的主题。</p></div>
+<nav id="menu" aria-label="28 天目录"><div class="chapter"><b>01　看懂配色</b><a href="#day1" data-n="1"><span>01</span>明度</a><a href="#day2" data-n="2"><span>02</span>色相</a><a href="#day3" data-n="3"><span>03</span>饱和度</a><a href="#day4" data-n="4"><span>04</span>相对冷暖</a><a href="#day5" data-n="5"><span>05</span>色彩面积</a><a href="#day6" data-n="6"><span>06</span>配色和谐</a><a href="#day7" data-n="7"><span>07</span>周练 · 配色</a></div><div class="chapter"><b>02　找到衬自己的颜色</b><a href="#day8" data-n="8"><span>08</span>贴脸色</a><a href="#day9" data-n="9"><span>09</span>面部明暗</a><a href="#day10" data-n="10"><span>10</span>鲜色位置</a><a href="#day11" data-n="11"><span>11</span>领口留边</a><a href="#day12" data-n="12"><span>12</span>领口线条</a><a href="#day13" data-n="13"><span>13</span>颜色与光线</a><a href="#day14" data-n="14"><span>14</span>周练 · 试色</a></div><div class="chapter"><b>03　看轮廓和比例</b><a href="#day15" data-n="15"><span>15</span>视觉分割</a><a href="#day16" data-n="16"><span>16</span>轮廓</a><a href="#day17" data-n="17"><span>17</span>视觉重量</a><a href="#day18" data-n="18"><span>18</span>叠穿露边</a><a href="#day19" data-n="19"><span>19</span>裤脚与鞋面</a><a href="#day20" data-n="20"><span>20</span>留白</a><a href="#day21" data-n="21"><span>21</span>周练 · 比例</a></div><div class="chapter"><b>04　穿出个人偏好</b><a href="#day22" data-n="22"><span>22</span>挺括与垂坠</a><a href="#day23" data-n="23"><span>23</span>材质光泽</a><a href="#day24" data-n="24"><span>24</span>图案疏密</a><a href="#day25" data-n="25"><span>25</span>风格混搭</a><a href="#day26" data-n="26"><span>26</span>场合判断</a><a href="#day27" data-n="27"><span>27</span>个人偏好</a><a href="#day28" data-n="28"><span>28</span>结课 · 独立选搭</a></div></nav>
+<article id="day1" data-week="0">
+    <div class="eyebrow"><span>第 01 天</span><span>第 1 周　看懂配色</span></div>
+    <h2>同样是蓝，哪件衣服的边缘更清楚？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>先选你喜欢的一套，再切换到黑白。哪一套更容易看清背心和衬衫的分界？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div id="veststudy">
+  <style>
+    #veststudy .pair {display:flex;justify-content:space-evenly;gap:10px;margin-block:8px 14px}
+    #veststudy .variant {flex:1;max-width:245px;text-align:center;min-width:0}
+    #veststudy .sketch {display:block;width:100%;height:auto;max-height:232px;margin:0 auto 6px;--cloth:#cfdff2;--binding:#8da7c2;--pleat:#af785b;--shade:#815138;--thread:#f2d1af}
+    .mono #veststudy .sketch {filter:grayscale(1)}
+    #veststudy .controls {display:flex;justify-content:center}
+  </style>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="veststudy-look" stroke-linejoin="round" stroke-linecap="round">
+        <path fill="var(--pleat)" d="M55 97H125L147 202Q124 208 90 208T33 202Z"/>
+        <path fill="var(--shade)" opacity=".65" d="M61 104L52 205L45 204ZM74 104L72 207L64 206ZM89 104L96 208H88ZM105 104L117 207L109 207ZM118 104L136 204L130 205Z"/>
+        <path stroke="var(--thread)" opacity=".58" fill="none" d="M63 113L54 202M77 113L75 205M91 113L99 205M109 113L120 204M120 113L138 202M35 199Q90 210 145 199"/>
+        <g fill="var(--cloth)" stroke="var(--binding)" stroke-width=".85">
+          <path d="M74 10L41 21Q32 25 28 48L15 95Q13 101 21 108L18 120L37 124L40 112Q46 110 47 100L53 67L49 117Q67 121 90 116Q113 121 131 117L127 67L133 100Q134 110 140 112L143 124L162 120L159 108Q167 101 165 95L152 48Q148 25 139 21L106 10Z"/>
+          <path fill="none" d="M21 108L40 112M159 108L140 112M26 96L33 109M39 105L37 111M154 96L147 109M141 105L143 111M86 106L86 117M93 106L93 117"/>
+        </g>
+        <path fill="currentColor" d="M48 18L72 10L90 43L108 10L132 18Q123 48 137 59L131 101L132 110Q90 115 48 110L49 101L43 59Q57 48 48 18Z"/>
+        <path fill="none" stroke="var(--cloth)" stroke-width="1" opacity=".46" d="M54 17Q62 49 44 63M126 17Q118 49 136 63M65 14L90 56L115 14M50 100Q90 104 130 100M51 103Q90 107 129 103M66 19L90 60L114 19"/>
+        <path fill="none" stroke="var(--shade)" stroke-opacity=".18" d="M53 105V109M58 105V110M63 106V110M68 106V110M73 106V111M78 106V111M83 106V111M88 106V111M93 106V111M98 106V111M103 106V111M108 106V111M113 106V110M118 105V110M123 105V110M128 105V109"/>
+        <path fill="var(--cloth)" stroke="var(--binding)" stroke-width=".85" d="M75 5L69 11L73 34L90 20L107 34L111 11L105 5Q90 10 75 5Z"/>
+        <path fill="var(--binding)" d="M75 6Q90 11 105 6L90 20Z"/>
+        <circle cx="90" cy="27" r="1.5" fill="var(--binding)"/>
+      </g>
+    </defs>
+  </svg>
+  <div class="pair">
+    <div class="variant">
+      <svg class="sketch" viewBox="0 0 180 215" role="img" aria-label="A，浅蓝衬衫叠藏蓝针织背心，配焦糖色褶裙" style="color:#222940"><use href="#veststudy-look"/></svg>
+      <span>A　藏蓝背心</span>
+    </div>
+    <div class="variant">
+      <svg class="sketch" viewBox="0 0 180 215" role="img" aria-label="B，衬衫和褶裙不变，换成浅色背心" style="color:#aeb8d8"><use href="#veststudy-look"/></svg>
+      <span>B　浅蓝背心</span>
+    </div>
+  </div>
+  </div><details class="photo"><summary>看原搭配图　12/24 · 02 号</summary><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看藏蓝背心叠浅蓝衬衫"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-02.webp" alt="藏蓝背心叠浅蓝衬衫"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-24-02" target="_blank" rel="noopener">藏蓝背心叠浅蓝衬衫 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#222940"></i><i style="background-color:#CFDFF2"></i><i style="background-color:#AF785B"></i><i style="background-color:#F2EFF0"></i><i style="background-color:#1A1D25"></i></div>
+        <details class="source"><summary>CLASSY.</summary><small>秋季衬衫专题第 5 套 · 摄影 谷田政史（CaNN）</small><a href="https://classy-online.jp/fashion/564910/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></details></aside>
+    <details class="idea"><summary>想好再翻开　<span>明度</span></summary>
+    <div class="explain"><p>明度指颜色看起来有多亮或多暗。两块颜色的明度相差越多，交界通常越容易辨认。</p><p>浅蓝衬衫从藏蓝背心的领口、袖子和下摆露出。换成浅蓝背心，轮廓会柔和一些。喜欢层次清楚，还是上身连成一片？两种偏好都说得通。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>留一件浅衬衫，分别叠深、浅两件背心或开衫。没有两件就用衣柜里的两块布并排试。</p></div>
+    <section class="jot"><h3><label for="jot1">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我想让___更突出，所以让它和旁边的___明暗差更大／更小。</p><textarea maxlength="700" rows="3" id="jot1" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day2" data-week="0">
+    <div class="eyebrow"><span>第 02 天</span><span>第 1 周　看懂配色</span></div>
+    <h2>颜色的名字里，藏着哪一点不同？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>在今天的十套里找最接近的两种蓝。它们一个偏紫，一个偏绿吗？如果只看出深浅不同，也可以如实记下。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看藏蓝与衬衫蓝"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-02.webp" alt="藏蓝与衬衫蓝"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-24-02" target="_blank" rel="noopener">藏蓝与衬衫蓝 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#222940"></i><i style="background-color:#CFDFF2"></i><i style="background-color:#AF785B"></i><i style="background-color:#F2EFF0"></i><i style="background-color:#1A1D25"></i></div>
+        <details class="source"><summary>CLASSY.</summary><small>秋季衬衫专题第 5 套 · 摄影 谷田政史（CaNN）</small><a href="https://classy-online.jp/fashion/564910/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看略偏青的浅蓝裤"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-08.webp" alt="略偏青的浅蓝裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 08 号</span>
+        <a class="caption" href="../#/look/2026-12-24-08" target="_blank" rel="noopener">略偏青的浅蓝裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#F0EFEA"></i><i style="background-color:#AACCD2"></i><i style="background-color:#492D22"></i><i style="background-color:#724937"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>秋季灯芯绒专题 · 图源 Getty Images</small><a href="https://www.vogue.co.kr/2026/10/12/%EC%A7%84%EB%8B%AC%EB%9E%98-%ED%95%84-%EB%95%8C%EA%B9%8C%EC%A7%80-%EC%B2%AD%EB%B0%94%EC%A7%80%EB%B3%B4%EB%8B%A4-%EC%9E%90%EC%A3%BC-%EC%9E%85%EC%9D%84-%EC%9D%B4-%EB%B0%94%EC%A7%80/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>色相</span></summary>
+    <div class="explain"><p>色相指颜色属于红、黄、绿、蓝等哪一类。说“蓝里带一点绿”在描述色相，说“浅一点”在描述明度。</p><p>对照浅蓝衬衫和浅蓝灯芯绒裤，可以试着命名为偏紫的蓝、偏青的蓝。背心和衬衫之间，最容易看到的差别可能仍是深浅。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>找出两件蓝衣服，放到同一张白纸旁。先描述偏向，再描述明暗，尽量把两句话分开。</p></div>
+    <section class="jot"><h3><label for="jot2">留一句判断　<span>1 分钟</span></label></h3>
+    <p>两件都是___色。一件偏___，另一件偏___。明度更高的是___。</p><textarea maxlength="700" rows="3" id="jot2" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day3" data-week="0">
+    <div class="eyebrow"><span>第 03 天</span><span>第 1 周　看懂配色</span></div>
+    <h2>“鲜”和“浅”，你能分开说吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从今日推荐里找一件颜色鲜明的单品和一件颜色偏灰的单品。尽量挑明暗相近、颜色相近的一对。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看夹克里的红针织"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-06.webp" alt="夹克里的红针织"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 06 号</span>
+        <a class="caption" href="../#/look/2026-12-18-06" target="_blank" rel="noopener">夹克里的红针织 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#47342A"></i><i style="background-color:#D43123"></i><i style="background-color:#F3F0E9"></i><i style="background-color:#A86C47"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>冬季档案。图源 Launchmetrics Spotlight，撰文 Lucrezia Malavolta。</small><a href="https://www.vogue.co.kr/2025/12/17/%EC%83%88%EB%B9%A8%EA%B0%84-%EB%8B%88%ED%8A%B8-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%8C%8C%ED%8B%B0%EA%B0%80-%EC%95%84%EB%8B%88%EC%96%B4%EB%8F%84-%EC%9E%85%EC%9D%84-%EC%88%98-%EC%9E%88/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看格纹西装里的酒红"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-08.webp" alt="格纹西装里的酒红"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 08 号</span>
+        <a class="caption" href="../#/look/2026-12-18-08" target="_blank" rel="noopener">格纹西装里的酒红 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#952338"></i><i style="background-color:#A89480"></i><i style="background-color:#30252A"></i><i style="background-color:#AC9E8D"></i></div>
+        <details class="source"><summary>non-no web</summary><small>摄影 菊地史（impress+），模特 出口夏希，造型 高野麻子。</small><a href="https://nonno.hpplus.jp/fashion/coordinate/406178/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>饱和度</span></summary>
+    <div class="explain"><p>饱和度可以先理解为颜色有多鲜，还是带了多少灰感。很浅的粉色也可能很淡，很深的红色也可能很浓。</p><p>两件红针织本身的深浅、周围的衣服也不同。看出酒红更暗，暂时还不能判定是饱和度让某件更抢眼。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>打开一张照片的编辑预览，只降低饱和度，观察原来最抢眼的颜色。取消编辑，再只调亮度。感受两种变化。</p></div>
+    <section class="jot"><h3><label for="jot3">留一句判断　<span>1 分钟</span></label></h3>
+    <p>颜色变灰时，我先注意到___。只调亮时，___的变化更明显。</p><textarea maxlength="700" rows="3" id="jot3" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day4" data-week="0">
+    <div class="eyebrow"><span>第 04 天</span><span>第 1 周　看懂配色</span></div>
+    <h2>一件棕色，放在谁旁边会更暖？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>挑一套有蓝和棕的搭配。用手挡住蓝色，再放开。棕色里偏橙、偏红的感觉有变化吗？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看深巧克力棕风衣与冰蓝手套"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-07.webp" alt="深巧克力棕风衣与冰蓝手套"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-24-07" target="_blank" rel="noopener">深巧克力棕风衣与冰蓝手套 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#392A25"></i><i style="background-color:#ADD4E9"></i><i style="background-color:#D5B1A9"></i><i style="background-color:#4C4240"></i><i style="background-color:#E8E6E1"></i></div>
+        <details class="source"><summary>W Korea</summary><small>2025 年秋季配色档案 · 原文图片账号 @katyaklema · 同篇另有近景</small><a href="https://www.wkorea.com/2025/10/29/%EC%95%88-%EC%9E%85%EA%B3%A0%EB%8A%94-%EB%AA%BB-%EB%B0%B0%EA%B8%B8-%EC%84%B8%EB%A0%A8%EB%90%9C-%EC%9D%B4-%EC%83%89-%EC%A1%B0%ED%95%A9/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看蓝运动装与橘棕包"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-10.jpg" alt="蓝运动装与橘棕包"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 10 号</span>
+        <a class="caption" href="../#/look/2026-12-24-10" target="_blank" rel="noopener">蓝运动装与橘棕包 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#417CCB"></i><i style="background-color:#6FA7ED"></i><i style="background-color:#B75C22"></i><i style="background-color:#202027"></i><i style="background-color:#EBE7DD"></i></div>
+        <details class="source"><summary>ELLE Korea</summary><small>冬季运动裤专题 · 原文图片账号 @ashleyaandewiel</small><a href="https://www.elle.co.kr/article/1913331" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>相对冷暖</span></summary>
+    <div class="explain"><p>冷暖是相对的色彩感受。比较时先说清参照物，同属棕色也能有偏橙和偏灰的差别。</p><p>橘棕包在一身蓝里容易显出暖意。深巧克力棕也能衬出手套的冰蓝。两套的明暗、面积同样不同，别把所有差异都归给冷暖。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>把同一件棕色小物先放在牛仔裤上，再放到暖米色毛衣上。看看它在哪一处显得更暖。</p></div>
+    <section class="jot"><h3><label for="jot4">留一句判断　<span>1 分钟</span></label></h3>
+    <p>同一个___，放在___边上时，我更能看出它偏___。</p><textarea maxlength="700" rows="3" id="jot4" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day5" data-week="0">
+    <div class="eyebrow"><span>第 05 天</span><span>第 1 周　看懂配色</span></div>
+    <h2>占地方最多的颜色，最先被看见吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>先扫一眼今日两套穿搭，各记下第一眼看到的是什么。再细看衣服，估计哪种颜色占的地方最大。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看棕风衣与冰蓝手套"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-07.webp" alt="棕风衣与冰蓝手套"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-24-07" target="_blank" rel="noopener">棕风衣与冰蓝手套 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#392A25"></i><i style="background-color:#ADD4E9"></i><i style="background-color:#D5B1A9"></i><i style="background-color:#4C4240"></i><i style="background-color:#E8E6E1"></i></div>
+        <details class="source"><summary>W Korea</summary><small>2025 年秋季配色档案 · 原文图片账号 @katyaklema · 同篇另有近景</small><a href="https://www.wkorea.com/2025/10/29/%EC%95%88-%EC%9E%85%EA%B3%A0%EB%8A%94-%EB%AA%BB-%EB%B0%B0%EA%B8%B8-%EC%84%B8%EB%A0%A8%EB%90%9C-%EC%9D%B4-%EC%83%89-%EC%A1%B0%ED%95%A9/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看蓝色套装与橘棕腋下包"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-10.jpg" alt="蓝色套装与橘棕腋下包"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 10 号</span>
+        <a class="caption" href="../#/look/2026-12-24-10" target="_blank" rel="noopener">蓝色套装与橘棕腋下包 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#417CCB"></i><i style="background-color:#6FA7ED"></i><i style="background-color:#B75C22"></i><i style="background-color:#202027"></i><i style="background-color:#EBE7DD"></i></div>
+        <details class="source"><summary>ELLE Korea</summary><small>冬季运动裤专题 · 原文图片账号 @ashleyaandewiel</small><a href="https://www.elle.co.kr/article/1913331" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>色彩面积</span></summary>
+    <div class="explain"><p>主色通常占较大面积，视觉焦点是你最先注意到的地方。面积、明暗差、位置和形状都会改变注意力。</p><p>07 的棕色、10 的蓝色各自铺了大面积。你也许先看见冰蓝手套、橘棕包，甚至那把格伞。把第一眼诚实记下，再找证据。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>找一件彩色围巾，先折窄露一条，再摊开。保持衣服和围巾位置不动，记录注意力何时转移。</p></div>
+    <section class="jot"><h3><label for="jot5">留一句判断　<span>1 分钟</span></label></h3>
+    <p>占得最多的是___，我最先看到___，可能因为___。</p><textarea maxlength="700" rows="3" id="jot5" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day6" data-week="0">
+    <div class="eyebrow"><span>第 06 天</span><span>第 1 周　看懂配色</span></div>
+    <h2>颜色有反差，为什么还能显得协调？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从今天的十套里选一套你愿意穿的撞色。除了两种明显不同的颜色，有没有一个颜色在别处又出现了？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看棕针织、白袖口与蓝牛仔"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-01.webp" alt="棕针织、白袖口与蓝牛仔"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-24-01" target="_blank" rel="noopener">棕针织、白袖口与蓝牛仔 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#3C2620"></i><i style="background-color:#FCFAF5"></i><i style="background-color:#96BFDB"></i><i style="background-color:#A35E37"></i><i style="background-color:#655348"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>冬季造型档案 · 摄影 前原哲也 · 模特 髙橋ひかる</small><a href="https://oggi.jp/7732869" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看红毛衣与红平底鞋"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-09.webp" alt="红毛衣与红平底鞋"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 09 号</span>
+        <a class="caption" href="../#/look/2026-12-18-09" target="_blank" rel="noopener">红毛衣与红平底鞋 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#464648"></i><i style="background-color:#E53037"></i><i style="background-color:#FCFAF5"></i><i style="background-color:#A4C5D7"></i></div>
+        <details class="source"><summary>CLASSY.</summary><small>冬季档案。人物摄影 嶌原祐矢（UM），模特 山崎紘菜，造型 川瀬英里奈。</small><a href="https://classy-online.jp/fashion/504848/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>配色和谐</span></summary>
+    <div class="explain"><p>可以从“哪里有联系、哪里有变化”判断配色是否合心意。重复能建立联系，反差能制造重点。是否喜欢还取决于想穿出的感觉。</p><p>01 的白出现在袖口和腰间，棕从上衣延续到鞋包。09 的红从上身跳到脚尖。遮住其中一处，如果你觉得更轻松，单一焦点也适合你。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>以通勤为目标，试着让袜子和一件上衣同色，再换成接近裤子的颜色。看你愿意保留哪版。</p></div>
+    <section class="jot"><h3><label for="jot6">留一句判断　<span>1 分钟</span></label></h3>
+    <p>___和___有联系，___带来反差。为了看起来更___，我会保留___。</p><textarea maxlength="700" rows="3" id="jot6" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day7" data-week="0">
+    <div class="eyebrow"><span>第 07 天</span><span>第 1 周　看懂配色</span></div>
+    <h2>不给术语提示，你能讲清自己的选择吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>遮住解析，挑两套你都喜欢的搭配。给自己一道题，穿去见新同事时想显得清爽又好接近，你会选哪套？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看冰蓝与浅焦糖"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-04.webp" alt="冰蓝与浅焦糖"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 04 号</span>
+        <a class="caption" href="../#/look/2026-12-24-04" target="_blank" rel="noopener">冰蓝与浅焦糖 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#C4DDF2"></i><i style="background-color:#E3B678"></i><i style="background-color:#F7F2E4"></i><i style="background-color:#254840"></i><i style="background-color:#E0D3B6"></i></div>
+        <details class="source"><summary>non-no web</summary><small>摄影 倉本侑磨（Pygmy Company）· 模特 香音</small><a href="https://nonno.hpplus.jp/fashion/coordinate/431532/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看深棕与冰蓝"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-07.webp" alt="深棕与冰蓝"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-24-07" target="_blank" rel="noopener">深棕与冰蓝 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#392A25"></i><i style="background-color:#ADD4E9"></i><i style="background-color:#D5B1A9"></i><i style="background-color:#4C4240"></i><i style="background-color:#E8E6E1"></i></div>
+        <details class="source"><summary>W Korea</summary><small>2025 年秋季配色档案 · 原文图片账号 @katyaklema · 同篇另有近景</small><a href="https://www.wkorea.com/2025/10/29/%EC%95%88-%EC%9E%85%EA%B3%A0%EB%8A%94-%EB%AA%BB-%EB%B0%B0%EA%B8%B8-%EC%84%B8%EB%A0%A8%EB%90%9C-%EC%9D%B4-%EC%83%89-%EC%A1%B0%ED%95%A9/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>周练 · 配色</span></summary>
+    <div class="explain"><p>用颜色、位置和变化说明偏好。要求自己指出一个看得见的细节，再预测换掉它会发生什么。</p><p>可以说“我选 04，冰蓝和浅焦糖都比较浅，上下衔接柔和”。也可以选 07，理由是深色大衣把小块浅蓝衬得很清楚。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>回到第 1 天的笔记。把“好看”换成一个今天能指出位置的细节，再把这个细节用到自己的衣服上。</p></div>
+    <section class="jot"><h3><label for="jot7">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我选___去___。因为___处的___。换成___后，我预计___。</p><textarea maxlength="700" rows="3" id="jot7" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day8" data-week="1">
+    <div class="eyebrow"><span>第 08 天</span><span>第 2 周　找到衬自己的颜色</span></div>
+    <h2>喜欢一件衣服的颜色，也喜欢它贴着脸吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>今天先用手遮住人物的脸，只选你喜欢的衣服颜色。再找一件颜色接近的衣服，让它靠近自己的下巴。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看浅粉围巾与深灰外套"><img loading="lazy" decoding="async" src="../media-2026-12-17-look-02.webp" alt="浅粉围巾与深灰外套"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/17 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-17-02" target="_blank" rel="noopener">浅粉围巾与深灰外套 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#46494C"></i><i style="background-color:#EFD5DF"></i><i style="background-color:#DAB7C6"></i><i style="background-color:#584F57"></i></div>
+        <details class="source"><summary>non-no web</summary><small>摄影 Yutaro Yamane（TRON），模特 紺野彩夏，造型 Chihiro Kato。</small><a href="https://nonno.hpplus.jp/fashion/coordinate/427880/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看白围巾与军绿夹克"><img loading="lazy" decoding="async" src="../media-2026-12-17-look-07.webp" alt="白围巾与军绿夹克"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/17 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-17-07" target="_blank" rel="noopener">白围巾与军绿夹克 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#FAFAFB"></i><i style="background-color:#756747"></i><i style="background-color:#BEBBB0"></i><i style="background-color:#503729"></i></div>
+        <details class="source"><summary>W Korea</summary><small>图片来源 @sonya_garyaeva，原文未另列摄影师。</small><a href="https://www.wkorea.com/2026/12/02/%EC%BD%94%ED%8A%B8-%ED%95%9C-%EB%B2%8C-%EA%B0%92%ED%95%98%EB%8A%94-%EA%B8%B0%ED%8A%B9%ED%95%9C-%ED%8D%BC-%EB%A8%B8%ED%94%8C%EB%9F%AC/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>贴脸色</span></summary>
+    <div class="explain"><p>贴脸色是紧挨面部的衣领、围巾、帽子等颜色。照片能告诉你颜色放在哪里，适不适合自己要在自己脸旁试。</p><p>两条围巾都把浅色放在脸附近。模特、光线和周围颜色不同，不能用这两张图替你判断粉色和白色哪个好。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>白天面向窗户，避开直射光。找两件衣服轮流放在下巴下方，露出相同面积，按 A、B、A 再试一轮。先看脸，再看衣服。</p></div>
+    <section class="jot"><h3><label for="jot8">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我喜欢___本身。放到脸旁，我更愿意穿___，理由是___。</p><textarea maxlength="700" rows="3" id="jot8" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day9" data-week="1">
+    <div class="eyebrow"><span>第 09 天</span><span>第 2 周　找到衬自己的颜色</span></div>
+    <h2>说“显黑”的时候，你具体看见了什么？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>先选一件你担心穿上显暗的上衣，再拿一件常穿的作对照。你在意的是整张脸显暗，还是眼下的阴影更明显？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看米色大衣的酒红宽领"><img loading="lazy" decoding="async" src="../media-2026-12-22-look-04.webp" alt="米色大衣的酒红宽领"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/22 · 04 号</span>
+        <a class="caption" href="../#/look/2026-12-22-04" target="_blank" rel="noopener">米色大衣的酒红宽领 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#E4D4B9"></i><i style="background-color:#782735"></i><i style="background-color:#2C2423"></i></div>
+        <details class="source"><summary>CHANEL 官网</summary><small>CHANEL 2026 秋冬 · Look 42。设计 Matthieu Blazy。所列日期为 Vogue 秀评发布日期。品牌图集未另标日期及单张摄影。</small><a href="https://www.chanel.com/gb/fashion/fall-winter-2026/l/FshCollection26K/the-looks/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看黄大衣里的黑帽兜"><img loading="lazy" decoding="async" src="../media-2026-12-22-look-09.jpg" alt="黄大衣里的黑帽兜"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/22 · 09 号</span>
+        <a class="caption" href="../#/look/2026-12-22-09" target="_blank" rel="noopener">黄大衣里的黑帽兜 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#F5C435"></i><i style="background-color:#1F1F1F"></i><i style="background-color:#C5CDD2"></i><i style="background-color:#EEE7D7"></i></div>
+        <details class="source"><summary>ELLE Japan</summary><small>LOEWE 2026 秋冬 · Look 07。设计 Jack McCollough、Lazaro Hernandez。图集署名 Courtesy of Loewe，未另署单张摄影。日期为日本版图集发布日期，造型编号与 Vogue 秀场记录核对。</small><a href="https://www.elle.com/jp/runway/g70670815/loewe-2026-27-fall-winter-collection-paris/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>面部明暗</span></summary>
+    <div class="explain"><p>把“显黑”拆成几个可观察的问题。眼下阴影有没有更明显？脸颊看起来是否均匀？嘴唇与面部的界线清不清楚？肤色深浅本身不决定好看与否。</p><p>酒红领和黑帽兜朝脸的方向延伸。照片只供观察位置。试穿时，你可能觉得深色衬得五官更清晰，也可能觉得阴影更重。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>同一窗边、同一面镜子、同一表情，两件衣服交替靠脸。只选一处观察。若用手机，关闭美颜，尽量固定曝光与白平衡。差别不稳定就记“看不出”。</p></div>
+    <section class="jot"><h3><label for="jot9">留一句判断　<span>1 分钟</span></label></h3>
+    <p>换到___后，我的___看起来___。再换回去时，这个感觉有／没有重复。</p><textarea maxlength="700" rows="3" id="jot9" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day10" data-week="1">
+    <div class="eyebrow"><span>第 10 天</span><span>第 2 周　找到衬自己的颜色</span></div>
+    <h2>颜色很喜欢，穿在脸旁却抢眼，怎么办？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>今天找一套帽子或领口有鲜色的，再找一套鞋包有鲜色的。哪一套让你的视线先停在脸附近？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看红针织帽"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-02.webp" alt="红针织帽"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-18-02" target="_blank" rel="noopener">红针织帽 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#D9D9D6"></i><i style="background-color:#F5F5F2"></i><i style="background-color:#CA2639"></i><i style="background-color:#6A4737"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原文标注图片账号 @the_akerke。</small><a href="https://www.wkorea.com/2026/11/20/%EC%9D%B4%EB%B2%88-%EA%B2%A8%EC%9A%B8-%EB%B9%A8%EA%B0%95%EC%9D%B4-%EC%A2%8B%EC%95%84/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看宽牛仔裤下的红鞋尖"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-01.webp" alt="宽牛仔裤下的红鞋尖"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-18-01" target="_blank" rel="noopener">宽牛仔裤下的红鞋尖 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#1B202B"></i><i style="background-color:#3065A2"></i><i style="background-color:#DF292F"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>图源 Getty Images，撰文 Lucrezia Malavolta。</small><a href="https://www.vogue.co.kr/2026/12/03/%EB%A0%88%EB%93%9C-%EC%97%B0%EB%A7%90%EC%97%90%EB%A7%8C-%EC%9E%85%EB%8A%94-%EC%BB%AC%EB%9F%AC%EA%B0%80-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>鲜色位置</span></summary>
+    <div class="explain"><p>同一种颜色放在不同位置，会改变视线停留的地方。也可以把喜欢的鲜色放在远离脸的位置。</p><p>红帽和红鞋分处两端。鲜色挨着面部，有时会引导人看脸，有时看完只记得帽子。哪一种更合心意，取决于你的目标。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>把同一条小丝巾分别系在颈间和包柄上，尽量露出一样多的颜色。后退两步看全身，注意第一眼停在哪里。</p></div>
+    <section class="jot"><h3><label for="jot10">留一句判断　<span>1 分钟</span></label></h3>
+    <p>___色我会放在___，因为我希望别人先看到___。</p><textarea maxlength="700" rows="3" id="jot10" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day11" data-week="1">
+    <div class="eyebrow"><span>第 11 天</span><span>第 2 周　找到衬自己的颜色</span></div>
+    <h2>露出一点内搭，脸旁有什么变化？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>找一套深外套配浅内搭的穿搭。用手指盖住领口浅色的部分，观察脸和深外套之间的分界。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看藏蓝背心里翻出的浅领尖"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-02.webp" alt="藏蓝背心里翻出的浅领尖"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-24-02" target="_blank" rel="noopener">藏蓝背心里翻出的浅领尖 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#222940"></i><i style="background-color:#CFDFF2"></i><i style="background-color:#AF785B"></i><i style="background-color:#F2EFF0"></i><i style="background-color:#1A1D25"></i></div>
+        <details class="source"><summary>CLASSY.</summary><small>秋季衬衫专题第 5 套 · 摄影 谷田政史（CaNN）</small><a href="https://classy-online.jp/fashion/564910/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看红毛衣里的白 T 恤"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-09.webp" alt="红毛衣里的白 T 恤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 09 号</span>
+        <a class="caption" href="../#/look/2026-12-18-09" target="_blank" rel="noopener">红毛衣里的白 T 恤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#464648"></i><i style="background-color:#E53037"></i><i style="background-color:#FCFAF5"></i><i style="background-color:#A4C5D7"></i></div>
+        <details class="source"><summary>CLASSY.</summary><small>冬季档案。人物摄影 嶌原祐矢（UM），模特 山崎紘菜，造型 川瀬英里奈。</small><a href="https://classy-online.jp/fashion/504848/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>领口留边</span></summary>
+    <div class="explain"><p>两块颜色之间出现第三种颜色时，原本直接相邻的边界就变了。细窄的内搭也可能成为醒目的亮线。</p><p>浅蓝领尖接在深背心和脸之间。白 T 则靠着红针织。亮边有时让脸周围显得清楚，有时它自己会变成最抢眼的一块。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>穿同一件深色针织，先把浅色内搭藏好，再露出一指宽。若白色太抢眼，另一次用灰白或浅蓝试。</p></div>
+    <section class="jot"><h3><label for="jot11">留一句判断　<span>1 分钟</span></label></h3>
+    <p>领口露___时，我先看见___。不露时，我更注意___。</p><textarea maxlength="700" rows="3" id="jot11" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day12" data-week="1">
+    <div class="eyebrow"><span>第 12 天</span><span>第 2 周　找到衬自己的颜色</span></div>
+    <h2>同样是领子，视线往下走还是往两侧走？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>找出一个 V 形领和一个横向展开的领口。用手指沿着领边慢慢划过去，线条最后指向哪里？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看蓝色 V 领与衬衫尖角"><img loading="lazy" decoding="async" src="../media-2026-12-22-look-01.jpg" alt="蓝色 V 领与衬衫尖角"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/22 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-22-01" target="_blank" rel="noopener">蓝色 V 领与衬衫尖角 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#2444B7"></i><i style="background-color:#C8BFC0"></i><i style="background-color:#567091"></i><i style="background-color:#BB8058"></i></div>
+        <details class="source"><summary>Miu Miu 官网</summary><small>Miu Miu 2027 春夏 · Look 08。设计 Miuccia Prada。所列日期为 Vogue 秀评发布日期。品牌图集未另标日期及单张摄影。</small><a href="https://www.miumiu.com/it/en/miumiu-club/fashion-shows/ss27-fashion-show.html" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看横向高领边"><img loading="lazy" decoding="async" src="../media-2026-12-22-look-07.jpg" alt="横向高领边"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/22 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-22-07" target="_blank" rel="noopener">横向高领边 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#855637"></i><i style="background-color:#464934"></i><i style="background-color:#E4D6C5"></i><i style="background-color:#1A1A19"></i></div>
+        <details class="source"><summary>CELINE 官网</summary><small>CELINE 2026 冬季 · Look 06。设计 Michael Rider。所列日期为品牌标注的巴黎秀场日期。图集未另标发布日期及单张摄影。</small><a href="https://www.celine.com/en-int/cm/runway-looks-winter2026" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>领口线条</span></summary>
+    <div class="explain"><p>领口的边缘形成方向线。斜线可以把视线带向胸前，横线会提醒你看肩颈两侧。发型、围巾也会改变这个形状。</p><p>01 的两条斜线在胸前相交，腰间还有交叉细绳。07 的领边平直，和肩部格纹一起向两侧铺开。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>在镜子前把同一件衬衫多扣一颗，再少扣一颗。对比你喜欢的留白和线条，先不套脸型公式。</p></div>
+    <section class="jot"><h3><label for="jot12">留一句判断　<span>1 分钟</span></label></h3>
+    <p>当领口从___变成___，我觉得肩颈看起来更___。</p><textarea maxlength="700" rows="3" id="jot12" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day13" data-week="1">
+    <div class="eyebrow"><span>第 13 天</span><span>第 2 周　找到衬自己的颜色</span></div>
+    <h2>试衣间喜欢的颜色，换个地方还喜欢吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从今日推荐里挑一件浅色上衣。想一想，你平时穿它的地方是窗边、办公室还是餐厅？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看白绒外套与米白长裤"><img loading="lazy" decoding="async" src="../media-2026-12-20-look-03.webp" alt="白绒外套与米白长裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/20 · 03 号</span>
+        <a class="caption" href="../#/look/2026-12-20-03" target="_blank" rel="noopener">白绒外套与米白长裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#F7F3E9"></i><i style="background-color:#E6E3D9"></i><i style="background-color:#242326"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原文图片署名 @lovisabarkman。</small><a href="https://www.wkorea.com/2026/12/18/%EB%B8%94%EB%9E%99%EB%B3%B4%EB%8B%A4-%EA%B7%BC%EC%82%AC%ED%95%9C-%EA%B2%A8%EC%9A%B8%EC%9D%98-%ED%99%94%EC%9D%B4%ED%8A%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看白外套与亮面长裙"><img loading="lazy" decoding="async" src="../media-2026-12-20-look-04.webp" alt="白外套与亮面长裙"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/20 · 04 号</span>
+        <a class="caption" href="../#/look/2026-12-20-04" target="_blank" rel="noopener">白外套与亮面长裙 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#F5F4F1"></i><i style="background-color:#DDDFDE"></i><i style="background-color:#26262A"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原文图片署名 @roerich.alena。</small><a href="https://www.wkorea.com/2026/12/18/%EB%B8%94%EB%9E%99%EB%B3%B4%EB%8B%A4-%EA%B7%BC%EC%82%AC%ED%95%9C-%EA%B2%A8%EC%9A%B8%EC%9D%98-%ED%99%94%EC%9D%B4%ED%8A%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>颜色与光线</span></summary>
+    <div class="explain"><p>衣料呈现的颜色和它受到的光有关。明亮的反光、阴影和相机处理，也会改变你看到的深浅。</p><p>两身都有白色，照片里的亮处可能来自衣料反光或灯光。只靠跨照片的对比，很难知道两件实物到底差多少。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>把同一件上衣穿到窗边，再到常用的室内灯下。各用另一件熟悉的衣服对照一次。主要按最常穿的场合做选择。</p></div>
+    <section class="jot"><h3><label for="jot13">留一句判断　<span>1 分钟</span></label></h3>
+    <p>在___光下我选 A，到了___我选___。最常穿的地方是___。</p><textarea maxlength="700" rows="3" id="jot13" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day14" data-week="1">
+    <div class="eyebrow"><span>第 14 天</span><span>第 2 周　找到衬自己的颜色</span></div>
+    <h2>能给自己留一条有条件的选色建议吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从本周选一件原本拿不准的衣服。先预测今天会更喜欢哪种穿法，再试一次。暂时别翻旧笔记。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看粉围巾靠脸"><img loading="lazy" decoding="async" src="../media-2026-12-17-look-02.webp" alt="粉围巾靠脸"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/17 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-17-02" target="_blank" rel="noopener">粉围巾靠脸 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#46494C"></i><i style="background-color:#EFD5DF"></i><i style="background-color:#DAB7C6"></i><i style="background-color:#584F57"></i></div>
+        <details class="source"><summary>non-no web</summary><small>摄影 Yutaro Yamane（TRON），模特 紺野彩夏，造型 Chihiro Kato。</small><a href="https://nonno.hpplus.jp/fashion/coordinate/427880/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看红色留在脚尖"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-01.webp" alt="红色留在脚尖"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-18-01" target="_blank" rel="noopener">红色留在脚尖 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#1B202B"></i><i style="background-color:#3065A2"></i><i style="background-color:#DF292F"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>图源 Getty Images，撰文 Lucrezia Malavolta。</small><a href="https://www.vogue.co.kr/2026/12/03/%EB%A0%88%EB%93%9C-%EC%97%B0%EB%A7%90%EC%97%90%EB%A7%8C-%EC%9E%85%EB%8A%94-%EC%BB%AC%EB%9F%AC%EA%B0%80-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>周练 · 试色</span></summary>
+    <div class="explain"><p>把观察写成带条件的个人经验。写下光线、衣物位置和想达到的效果，给自己留出改变意见的空间。</p><p>例如“办公室灯下，我喜欢深色外套里露一点浅领，眼下阴影没那么突出”。另一天如果观察不同，可以同时留下两条记录。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>换一下上次试穿的先后顺序。复测一个结论。没有稳定差异时，就按照喜欢、舒服和现有衣服好不好搭来选。</p></div>
+    <section class="jot"><h3><label for="jot14">留一句判断　<span>1 分钟</span></label></h3>
+    <p>在___环境里，我倾向___。我注意到___。下次要再确认___。</p><textarea maxlength="700" rows="3" id="jot14" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day15" data-week="2">
+    <div class="eyebrow"><span>第 15 天</span><span>第 3 周　看轮廓和比例</span></div>
+    <h2>你第一眼把上半身看到哪里为止？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从今天选一套短外套和一套上下同色的搭配。眯起眼，找上衣和下装之间最容易看到的一条横线。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看灰绿短夹克与蓝牛仔裤"><img loading="lazy" decoding="async" src="../media-2026-12-19-look-02.webp" alt="灰绿短夹克与蓝牛仔裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/19 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-19-02" target="_blank" rel="noopener">灰绿短夹克与蓝牛仔裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#778A7D"></i><i style="background-color:#335889"></i><i style="background-color:#34392E"></i><i style="background-color:#171719"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>Getty Images，原文配图人物 Alma Jodorowsky。</small><a href="https://www.vogue.co.kr/2026/11/05/%EC%85%80%EB%9F%BD%EB%93%A4%EC%9D%80-%EC%B2%AD%EB%B0%94%EC%A7%80%EC%97%90-%EC%9D%B4%EB%9F%B0-%ED%8C%A8%EB%94%A9%EC%9D%84-%EC%9E%85%EC%8A%B5%EB%8B%88%EB%8B%A4/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看浅灰外套与同色宽裤"><img loading="lazy" decoding="async" src="../media-2026-12-19-look-06.webp" alt="浅灰外套与同色宽裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/19 · 06 号</span>
+        <a class="caption" href="../#/look/2026-12-19-06" target="_blank" rel="noopener">浅灰外套与同色宽裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#D4D9D4"></i><i style="background-color:#88C1DD"></i><i style="background-color:#243337"></i><i style="background-color:#AE3052"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>摄影 三瓶康友，模特 滝沢カレン，造型 東 美穂。2025 年冬季档案。</small><a href="https://oggi.jp/7647999" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>视觉分割</span></summary>
+    <div class="explain"><p>衣摆、腰带和颜色的交界，都会把全身分成几段。眼睛先看到的分界不一定在真实腰线。</p><p>短夹克在牛仔裤上方收住，颜色也跟着换了。同色外套与宽裤的接缝更含蓄，内搭的条纹反而可能先被你看见。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>同一件上衣和同一条裤子，先全放出来，再只把前摆塞入一小段。站远一点，观察哪一版更接近你想要的松弛感。</p></div>
+    <section class="jot"><h3><label for="jot15">留一句判断　<span>1 分钟</span></label></h3>
+    <p>第一道明显的横线在___，把它上移／下移后，___。</p><textarea maxlength="700" rows="3" id="jot15" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day16" data-week="2">
+    <div class="eyebrow"><span>第 16 天</span><span>第 3 周　看轮廓和比例</span></div>
+    <h2>把衣服涂成一片黑，还认得出它的形状吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>挑两身宽松搭配，忽略领子和花纹，用手沿肩、袖、臀部到裤脚描一遍轮廓。哪里向外展开，哪里收回？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看西装与束脚气球裤"><img loading="lazy" decoding="async" src="../media-2026-12-13-look-02.jpg" alt="西装与束脚气球裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/13 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-13-02" target="_blank" rel="noopener">西装与束脚气球裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#4c4e51"></i><i style="background-color:#f2f0e7"></i><i style="background-color:#a38e78"></i><i style="background-color:#39272e"></i></div>
+        <details class="source"><summary>COSMOPOLITAN Korea</summary><small>原文图片署名 Instagram @chae_jungan</small><a href="https://www.cosmopolitan.co.kr/article/1914664" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看短工装夹克与宽牛仔"><img loading="lazy" decoding="async" src="../media-2026-12-13-look-06.jpg" alt="短工装夹克与宽牛仔"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/13 · 06 号</span>
+        <a class="caption" href="../#/look/2026-12-13-06" target="_blank" rel="noopener">短工装夹克与宽牛仔 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#252b31"></i><i style="background-color:#bc8559"></i><i style="background-color:#e7dfce"></i><i style="background-color:#42596b"></i></div>
+        <details class="source"><summary>ELLE Korea</summary><small>摄影 Launchmetrics Spotlight；原文标注 2026秋冬米兰时装周街拍</small><a href="https://www.elle.co.kr/article/1913429" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>轮廓</span></summary>
+    <div class="explain"><p>轮廓是整身或单件衣服的外边界。宽度相近的裤子，可以向下直落，也可以在膝边鼓出、到脚踝再收。</p><p>气球裤的下端收紧，把弧线留在小腿上方。宽牛仔裤的线条更直。两者都能宽松，形状却不同。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>穿宽裤，用手在一侧裤脚轻轻收一下，松开再看。比较两条外侧线，你更喜欢哪种走向？</p></div>
+    <section class="jot"><h3><label for="jot16">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我喜欢的宽松是___处展开，___处收住。</p><textarea maxlength="700" rows="3" id="jot16" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day17" data-week="2">
+    <div class="eyebrow"><span>第 17 天</span><span>第 3 周　看轮廓和比例</span></div>
+    <h2>一条宽裤，下面接什么鞋才合心意？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从今日搭配里找一双厚底鞋和一双露出一点鞋尖的鞋。遮住脚，再放开，裤腿给你的感觉变了吗？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看深灰宽裤与厚底运动鞋"><img loading="lazy" decoding="async" src="../media-2026-12-13-look-01.jpg" alt="深灰宽裤与厚底运动鞋"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/13 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-13-01" target="_blank" rel="noopener">深灰宽裤与厚底运动鞋 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#b7aa63"></i><i style="background-color:#8bb9db"></i><i style="background-color:#333641"></i></div>
+        <details class="source"><summary>CLASSY.</summary><small>摄影 菊地史（impress+）；模特 安斉星来</small><a href="https://classy-online.jp/fashion/578946/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看蓝色阔腿裤与红鞋尖"><img loading="lazy" decoding="async" src="../media-2026-12-18-look-01.webp" alt="蓝色阔腿裤与红鞋尖"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/18 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-18-01" target="_blank" rel="noopener">蓝色阔腿裤与红鞋尖 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#1B202B"></i><i style="background-color:#3065A2"></i><i style="background-color:#DF292F"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>图源 Getty Images，撰文 Lucrezia Malavolta。</small><a href="https://www.vogue.co.kr/2026/12/03/%EB%A0%88%EB%93%9C-%EC%97%B0%EB%A7%90%EC%97%90%EB%A7%8C-%EC%9E%85%EB%8A%94-%EC%BB%AC%EB%9F%AC%EA%B0%80-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>视觉重量</span></summary>
+    <div class="explain"><p>视觉重量指某一处看起来有多少分量。大小、深浅、厚薄和细节都会影响它，和实际重量是两回事。</p><p>厚鞋底在宽裤下留下扎实的一块，尖头鞋只露一点也可能很醒目。先分清“抢眼”和“有分量”这两种感觉。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>用同一条宽裤配两双颜色接近、鞋底厚薄不同的鞋。站远一点看，再走几步，检查后摆是否拖地。</p></div>
+    <section class="jot"><h3><label for="jot17">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我想让脚下更轻巧／稳当，所以选___。走动时___。</p><textarea maxlength="700" rows="3" id="jot17" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day18" data-week="2">
+    <div class="eyebrow"><span>第 18 天</span><span>第 3 周　看轮廓和比例</span></div>
+    <h2>多出来一截衣摆，什么时候有用？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>找一件从外套下露出来的衬衫，遮住它。你的眼睛更容易把上身看成一整块，还是分成好几段？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看深棕针织与白衬衫"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-01.webp" alt="深棕针织与白衬衫"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-24-01" target="_blank" rel="noopener">深棕针织与白衬衫 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#3C2620"></i><i style="background-color:#FCFAF5"></i><i style="background-color:#96BFDB"></i><i style="background-color:#A35E37"></i><i style="background-color:#655348"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>冬季造型档案 · 摄影 前原哲也 · 模特 髙橋ひかる</small><a href="https://oggi.jp/7732869" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看短夹克下的格纹衬衫斜角"><img loading="lazy" decoding="async" src="../media-2026-12-19-look-03.webp" alt="短夹克下的格纹衬衫斜角"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/19 · 03 号</span>
+        <a class="caption" href="../#/look/2026-12-19-03" target="_blank" rel="noopener">短夹克下的格纹衬衫斜角 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#4C513A"></i><i style="background-color:#8A3136"></i><i style="background-color:#AD7B40"></i><i style="background-color:#75828D"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原文图片署名 @hannahlovey。</small><a href="https://www.wkorea.com/2026/12/15/%ED%8F%AC%EA%B7%BC%ED%95%9C-%EC%98%AC%EA%B2%A8%EC%9A%B8-%EB%A1%B1%ED%8C%A8%EB%94%A9%EC%9D%80-%EB%84%A3%EC%96%B4%EB%91%90%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%9E%85%EC%96%B4%EB%B3%B4%EC%84%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>叠穿露边</span></summary>
+    <div class="explain"><p>露边让内层的颜色和形状进入整套搭配。直线能给出清楚的边界，斜角会改变视线的方向。</p><p>白衬衫在腰间和袖口重复，看起来有关联。格纹衬衫又多出一个斜角，可能比夹克本身更抢眼。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>穿一件长内搭和短毛衣。依次藏住下摆、露一点、露一掌。保持袖口不变，看哪一版层次足够又方便活动。</p></div>
+    <section class="jot"><h3><label for="jot18">留一句判断　<span>1 分钟</span></label></h3>
+    <p>当___露到___，我先看到___。再多一点就会___。</p><textarea maxlength="700" rows="3" id="jot18" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day19" data-week="2">
+    <div class="eyebrow"><span>第 19 天</span><span>第 3 周　看轮廓和比例</span></div>
+    <h2>裤长差一点，站着和走路有什么分别？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>找一张裤脚落在鞋面的照片。顺着裤线向下看，布在哪儿开始弯折？能看到多少鞋面？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看宽裤搭厚底短靴"><img loading="lazy" decoding="async" src="../media-2026-12-16-look-03.webp" alt="宽裤搭厚底短靴"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/16 · 03 号</span>
+        <a class="caption" href="../#/look/2026-12-16-03" target="_blank" rel="noopener">宽裤搭厚底短靴 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#B5AD8E"></i><i style="background-color:#705243"></i><i style="background-color:#191B26"></i><i style="background-color:#A59280"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>图片 Getty Images，原文 Joy Montgomery、Peter Bevan。</small><a href="https://www.vogue.co.kr/2026/12/10/%EC%96%B4%EA%B9%80%EC%97%86%EC%9D%B4-%EB%8F%8C%EC%95%84%EC%98%A8-%EC%96%B4%EA%B7%B8-%EB%B6%80%EC%B8%A0-%EC%98%AC%ED%95%B4%EB%8A%94-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%8B%A0%EC%8A%B5%EB%8B%88%EB%8B%A4/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看牛仔裤搭高帮鞋"><img loading="lazy" decoding="async" src="../media-2026-12-16-look-05.webp" alt="牛仔裤搭高帮鞋"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/16 · 05 号</span>
+        <a class="caption" href="../#/look/2026-12-16-05" target="_blank" rel="noopener">牛仔裤搭高帮鞋 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#547594"></i><i style="background-color:#2D4D73"></i><i style="background-color:#F2F1EC"></i><i style="background-color:#AB7138"></i><i style="background-color:#BD3E31"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>图片 Getty Images，原文 Michel Mejía。</small><a href="https://www.vogue.co.kr/2026/12/14/%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8-%ED%95%8F-%EB%8D%B0%EB%8B%98%EA%B3%BC-%EA%B0%80%EC%9E%A5-%EC%9E%98-%EC%96%B4%EC%9A%B8%EB%A6%AC%EB%8A%94-%EC%9D%B4-%EC%8B%A0%EB%B0%9C/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>裤脚与鞋面</span></summary>
+    <div class="explain"><p>裤长遇到鞋面后，裤脚可能平直落下，也可能出现一道或几道褶。鞋的高度和形状会改变落点。</p><p>03 可以观察裤脚在靴面上的弯折，05 的鞋侧有红色小图案。静止照片只能提示你看哪里，走动时的效果要自己试。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>搭常穿的鞋，把裤脚向内折一点再放下。站、坐、走几步，选一个既喜欢又不会踩住后摆的长度。</p></div>
+    <section class="jot"><h3><label for="jot19">留一句判断　<span>1 分钟</span></label></h3>
+    <p>搭___鞋时，我喜欢裤脚停在___。坐下后___。</p><textarea maxlength="700" rows="3" id="jot19" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day20" data-week="2">
+    <div class="eyebrow"><span>第 20 天</span><span>第 3 周　看轮廓和比例</span></div>
+    <h2>穿得很厚，哪里还能让眼睛歇一下？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从今天找一身多层穿搭。盖住一小块素色区域，剩下的花纹、褶子是不是一下子挤在了一起？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看格纹衬衫与破洞牛仔"><img loading="lazy" decoding="async" src="../media-2026-12-19-look-03.webp" alt="格纹衬衫与破洞牛仔"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/19 · 03 号</span>
+        <a class="caption" href="../#/look/2026-12-19-03" target="_blank" rel="noopener">格纹衬衫与破洞牛仔 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#4C513A"></i><i style="background-color:#8A3136"></i><i style="background-color:#AD7B40"></i><i style="background-color:#75828D"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原文图片署名 @hannahlovey。</small><a href="https://www.wkorea.com/2026/12/15/%ED%8F%AC%EA%B7%BC%ED%95%9C-%EC%98%AC%EA%B2%A8%EC%9A%B8-%EB%A1%B1%ED%8C%A8%EB%94%A9%EC%9D%80-%EB%84%A3%EC%96%B4%EB%91%90%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%9E%85%EC%96%B4%EB%B3%B4%EC%84%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看大衣里的一片白褶裙"><img loading="lazy" decoding="async" src="../media-2026-12-19-look-10.webp" alt="大衣里的一片白褶裙"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/19 · 10 号</span>
+        <a class="caption" href="../#/look/2026-12-19-10" target="_blank" rel="noopener">大衣里的一片白褶裙 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#50403E"></i><i style="background-color:#F3ECE4"></i><i style="background-color:#DCB7A2"></i><i style="background-color:#272326"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>摄影 渡辺謙太郎，模特 有末麻祐子，造型 川上さやか。2025 年冬季档案。</small><a href="https://oggi.jp/7629142" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>留白</span></summary>
+    <div class="explain"><p>留白可以是一段变化少的颜色、一片平整的面料，也可以是一处开口。它不限定颜色，也不用露肤。</p><p>格纹、字母、破洞都有细节。另一套大衣中间的白裙虽然有褶，颜色却连续。哪里安静，要和旁边比。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>穿一身有花纹的衣服，把花围巾换成同样大小的素色围巾。保暖程度不变，观察脸旁和上身哪个更轻松。</p></div>
+    <section class="jot"><h3><label for="jot20">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我想在___留一块简单的区域，好让___看得更清楚。</p><textarea maxlength="700" rows="3" id="jot20" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day21" data-week="2">
+    <div class="eyebrow"><span>第 21 天</span><span>第 3 周　看轮廓和比例</span></div>
+    <h2>用同一件外套，能穿出两种节奏吗？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>挑一套你喜欢的宽松穿搭。先预判，如果只把内搭多露一点，整身会变得更有层次，还是显得切分太多？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看短羽绒、长衬衫、宽卫裤"><img loading="lazy" decoding="async" src="../media-2026-12-21-look-07.webp" alt="短羽绒、长衬衫、宽卫裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/21 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-21-07" target="_blank" rel="noopener">短羽绒、长衬衫、宽卫裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#1B2331"></i><i style="background-color:#B8D7F0"></i><i style="background-color:#D5D7DB"></i><i style="background-color:#8AD4CC"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>摄影 金谷章平，模特 朝比奈 彩，造型 渡辺智佳。</small><a href="https://oggi.jp/8005584" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看浅灰外套和宽裤"><img loading="lazy" decoding="async" src="../media-2026-12-19-look-06.webp" alt="浅灰外套和宽裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/19 · 06 号</span>
+        <a class="caption" href="../#/look/2026-12-19-06" target="_blank" rel="noopener">浅灰外套和宽裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#D4D9D4"></i><i style="background-color:#88C1DD"></i><i style="background-color:#243337"></i><i style="background-color:#AE3052"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>摄影 三瓶康友，模特 滝沢カレン，造型 東 美穂。2025 年冬季档案。</small><a href="https://oggi.jp/7647999" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>周练 · 比例</span></summary>
+    <div class="explain"><p>回忆本周的三个观察点。外轮廓往哪里走？最明显的分界在哪里？脚下怎么收尾？</p><p>可以借 07 的叠穿，只露一截浅蓝。也可以借 06 的做法，让外套和裤子颜色接近。先选想要的效果，再动手。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>今天只变内搭下摆，拍两张同距离的全身照。选一版，再从笔记里找一句能解释这次选择的话。</p></div>
+    <section class="jot"><h3><label for="jot21">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我本来预计___。实际看起来___，最明显的证据在___。</p><textarea maxlength="700" rows="3" id="jot21" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day22" data-week="3">
+    <div class="eyebrow"><span>第 22 天</span><span>第 4 周　穿出个人偏好</span></div>
+    <h2>哪一件衣服能自己撑出形状？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>从今天的图里找一条直挺的边、一处自然垂下的长褶。它们出现在哪里？衣服是在撑开，还是顺着身体落下？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看短工装夹克与牛仔裤"><img loading="lazy" decoding="async" src="../media-2026-12-13-look-06.jpg" alt="短工装夹克与牛仔裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/13 · 06 号</span>
+        <a class="caption" href="../#/look/2026-12-13-06" target="_blank" rel="noopener">短工装夹克与牛仔裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#252b31"></i><i style="background-color:#bc8559"></i><i style="background-color:#e7dfce"></i><i style="background-color:#42596b"></i></div>
+        <details class="source"><summary>ELLE Korea</summary><small>摄影 Launchmetrics Spotlight；原文标注 2026秋冬米兰时装周街拍</small><a href="https://www.elle.co.kr/article/1913429" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看短绒夹克与深灰软宽裤"><img loading="lazy" decoding="async" src="../media-2026-12-11-look-09.jpg" alt="短绒夹克与深灰软宽裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/11 · 09 号</span>
+        <a class="caption" href="../#/look/2026-12-11-09" target="_blank" rel="noopener">短绒夹克与深灰软宽裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#a98a63"></i><i style="background-color:#353030"></i><i style="background-color:#eee9df"></i><i style="background-color:#59616a"></i></div>
+        <details class="source"><summary>ELLE Korea</summary><small>@biladariia</small><a href="https://www.elle.co.kr/article/1914404" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>挺括与垂坠</span></summary>
+    <div class="explain"><p>挺括是面料维持形状的能力，垂坠描述它在重力下怎么落、怎么起褶。厚薄和软硬需要分开看。</p><p>工装夹克的边和口袋保留方形，软裤向下形成长褶。照片适合观察外观，具体成分和触感还要看标签或摸实物。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>把两件衣物分别搭在手背，留出差不多长的布。看看谁更向外撑，谁顺着手垂落。想象它做成阔腿裤的样子。</p></div>
+    <section class="jot"><h3><label for="jot22">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我希望___维持形状，希望___自然下垂，因为___。</p><textarea maxlength="700" rows="3" id="jot22" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day23" data-week="3">
+    <div class="eyebrow"><span>第 23 天</span><span>第 4 周　穿出个人偏好</span></div>
+    <h2>同一身白，为什么还能看出层次？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>在今天找颜色接近、表面感觉不同的两件衣服。先看亮处的形状，是散开的一片，还是一条清楚的亮带？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看白绒外套与直筒裤"><img loading="lazy" decoding="async" src="../media-2026-12-20-look-03.webp" alt="白绒外套与直筒裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/20 · 03 号</span>
+        <a class="caption" href="../#/look/2026-12-20-03" target="_blank" rel="noopener">白绒外套与直筒裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#F7F3E9"></i><i style="background-color:#E6E3D9"></i><i style="background-color:#242326"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原文图片署名 @lovisabarkman。</small><a href="https://www.wkorea.com/2026/12/18/%EB%B8%94%EB%9E%99%EB%B3%B4%EB%8B%A4-%EA%B7%BC%EC%82%AC%ED%95%9C-%EA%B2%A8%EC%9A%B8%EC%9D%98-%ED%99%94%EC%9D%B4%ED%8A%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看白绒外套与亮面裙"><img loading="lazy" decoding="async" src="../media-2026-12-20-look-04.webp" alt="白绒外套与亮面裙"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/20 · 04 号</span>
+        <a class="caption" href="../#/look/2026-12-20-04" target="_blank" rel="noopener">白绒外套与亮面裙 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#F5F4F1"></i><i style="background-color:#DDDFDE"></i><i style="background-color:#26262A"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原文图片署名 @roerich.alena。</small><a href="https://www.wkorea.com/2026/12/18/%EB%B8%94%EB%9E%99%EB%B3%B4%EB%8B%A4-%EA%B7%BC%EC%82%AC%ED%95%9C-%EA%B2%A8%EC%9A%B8%EC%9D%98-%ED%99%94%EC%9D%B4%ED%8A%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>材质光泽</span></summary>
+    <div class="explain"><p>光泽描述表面怎么反光。浅色布料也能很哑光，深色布料也可能出现很亮的高光。</p><p>白绒的表面有细小阴影，亮面裙顺着褶子出现亮带。03 与 04 的下装版型也变了，所以再拿相似颜色的实物比一比。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>在同一盏灯下，转动一块光滑布料和一块针织。留意哪块布的亮处跟着角度走。没有合适衣物就拿包和围巾。</p></div>
+    <section class="jot"><h3><label for="jot23">留一句判断　<span>1 分钟</span></label></h3>
+    <p>颜色接近时，我想让___有光泽，让___保持柔和。</p><textarea maxlength="700" rows="3" id="jot23" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day24" data-week="3">
+    <div class="eyebrow"><span>第 24 天</span><span>第 4 周　穿出个人偏好</span></div>
+    <h2>为什么远看像纯色，走近才发现有格子？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>找两套有图案的衣服。把图片缩到缩略图大小，再放大。哪块图案在两种距离下都看得清？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看红黑黄格纹裙"><img loading="lazy" decoding="async" src="../media-2026-12-14-look-03.jpg" alt="红黑黄格纹裙"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/14 · 03 号</span>
+        <a class="caption" href="../#/look/2026-12-14-03" target="_blank" rel="noopener">红黑黄格纹裙 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#6d7154"></i><i style="background-color:#c52627"></i><i style="background-color:#292725"></i><i style="background-color:#bd692e"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>原文街拍单图署名 Getty Images；未列出单张摄影师</small><a href="https://www.vogue.co.kr/2026/11/18/멋쟁이들은-지금-한발-앞서-이-치마를-입고-있습니다/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看深色细格长裙"><img loading="lazy" decoding="async" src="../media-2026-12-14-look-07.jpg" alt="深色细格长裙"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/14 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-14-07" target="_blank" rel="noopener">深色细格长裙 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#bda67f"></i><i style="background-color:#1b2533"></i><i style="background-color:#f2ede2"></i><i style="background-color:#ef6b2c"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>原文街拍单图署名 Getty Images；未列出单张摄影师</small><a href="https://www.vogue.co.kr/2026/11/18/멋쟁이들은-지금-한발-앞서-이-치마를-입고-있습니다/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>图案疏密</span></summary>
+    <div class="explain"><p>图案的大小、间距和底色反差，会一起决定它在远处有多明显。越密越小的细节，远看越容易连成一片。</p><p>两条裙子都有格纹，一条颜色反差明显，另一条更接近深色整块。先看远处的整体，再看近处的细节。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>拿一件条纹或格纹衣服，近看一次，后退几步再看。选一个你希望它被注意到的距离。</p></div>
+    <section class="jot"><h3><label for="jot24">留一句判断　<span>1 分钟</span></label></h3>
+    <p>在___距离，___看起来像___。我愿意把它穿去___。</p><textarea maxlength="700" rows="3" id="jot24" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day25" data-week="3">
+    <div class="eyebrow"><span>第 25 天</span><span>第 4 周　穿出个人偏好</span></div>
+    <h2>同样是学院感，哪里多了一点运动味？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>在今天的十套里选一身有反差的组合。先点出让你觉得“学院”或“运动”的具体单品，再猜换掉哪件变化最大。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看运动夹克与灰褶裙"><img loading="lazy" decoding="async" src="../media-2026-12-21-look-01.webp" alt="运动夹克与灰褶裙"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/21 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-21-01" target="_blank" rel="noopener">运动夹克与灰褶裙 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#509FDC"></i><i style="background-color:#1D334D"></i><i style="background-color:#736F6C"></i><i style="background-color:#EB703A"></i></div>
+        <details class="source"><summary>W Korea</summary><small>原图署名 @rubipigeon。2026 年初秋造型。</small><a href="https://www.wkorea.com/2026/09/20/%ED%8A%B8%EB%9E%99-%EC%9E%AC%ED%82%B7-%ED%95%98%EB%82%98%EB%A1%9C-%EC%8A%A4%ED%8A%B8%EB%A6%AC%ED%8A%B8-%EA%B0%90%EC%84%B1%EB%B6%80%ED%84%B0-%EC%9D%80%EA%B7%BC%ED%95%9C-%EC%84%B9%EC%8B%9C%EB%AF%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看棕西装与灰帽衫"><img loading="lazy" decoding="async" src="../media-2026-12-21-look-04.webp" alt="棕西装与灰帽衫"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/21 · 04 号</span>
+        <a class="caption" href="../#/look/2026-12-21-04" target="_blank" rel="noopener">棕西装与灰帽衫 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#604045"></i><i style="background-color:#C2C3C9"></i><i style="background-color:#E5D4AC"></i><i style="background-color:#783E3C"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>原图署名 @yuliiacharm。2025 年冬季档案。</small><a href="https://www.vogue.co.kr/2025/11/23/%ED%9B%84%EB%94%94-%ED%95%98%EB%82%98-%EB%8D%94%ED%96%88%EC%9D%84-%EB%BF%90%EC%9D%B8%EB%8D%B0-%EA%B2%A8%EC%9A%B8-%EB%A3%A9%EC%9D%B4-%EC%99%84%EC%A0%84%ED%9E%88-%EB%8B%AC%EB%9D%BC%EC%A1%8C%EC%8A%B5/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>风格混搭</span></summary>
+    <div class="explain"><p>风格判断可以从具体线索开始。翻领、褶裙、帽兜、运动侧条都会唤起联想，同一件衣服换个搭档也能变味。</p><p>01 的立领运动夹克和百褶裙给出两种线索。04 的帽兜从西装领翻出。如果换成圆领针织，外套的正式感可能更明显。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>固定西装或夹克和裤子，轮流配帽衫与圆领打底。选一个你愿意穿去上班的版本，说出一个理由。</p></div>
+    <section class="jot"><h3><label for="jot25">留一句判断　<span>1 分钟</span></label></h3>
+    <p>这套的___让我想到___。加入___后，更适合我的___场景。</p><textarea maxlength="700" rows="3" id="jot25" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day26" data-week="3">
+    <div class="eyebrow"><span>第 26 天</span><span>第 4 周　穿出个人偏好</span></div>
+    <h2>从周末换到上班，你最想改哪一件？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>选一套你很喜欢、但明天可能不会照穿的造型。具体障碍是走路、温度、工作场合，还是单纯不习惯？</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看侧条运动裤与棕色手提包"><img loading="lazy" decoding="async" src="../media-2026-12-21-look-09.webp" alt="侧条运动裤与棕色手提包"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/21 · 09 号</span>
+        <a class="caption" href="../#/look/2026-12-21-09" target="_blank" rel="noopener">侧条运动裤与棕色手提包 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#ECE8DD"></i><i style="background-color:#322D35"></i><i style="background-color:#673D2F"></i><i style="background-color:#95654D"></i></div>
+        <details class="source"><summary>VOGUE Korea</summary><small>原图署名 @whatgigiwears。2026 年 1 月冬季档案。</small><a href="https://www.vogue.co.kr/2026/01/19/%ED%8E%B8%ED%95%98%EA%B2%8C%EB%A7%8C-%EC%9E%85%EB%8D%98-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D-%ED%8C%AC%EC%B8%A0-%EC%9D%B4%EC%A0%9C-%EC%95%BD%EC%86%8D-%EA%B0%88-%EB%95%8C-%EC%9E%85%EC%9C%BC%EC%84%B8/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看浅蓝长衬衫与灰卫裤"><img loading="lazy" decoding="async" src="../media-2026-12-21-look-07.webp" alt="浅蓝长衬衫与灰卫裤"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/21 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-21-07" target="_blank" rel="noopener">浅蓝长衬衫与灰卫裤 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#1B2331"></i><i style="background-color:#B8D7F0"></i><i style="background-color:#D5D7DB"></i><i style="background-color:#8AD4CC"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>摄影 金谷章平，模特 朝比奈 彩，造型 渡辺智佳。</small><a href="https://oggi.jp/8005584" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>场合判断</span></summary>
+    <div class="explain"><p>穿搭判断也包含实际条件。先说清想保留的细节，再选一件能解决现实问题的单品。</p><p>偏爱 07 的浅蓝露边，工作时却不方便穿卫裤，可以试试换成灰色直筒裤。如果穿着要求宽松，也可以保留卫裤。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>拿明天要穿的衣服，背上常用的包，坐下再抬手。找出最影响体验的一处，只改那一处。</p></div>
+    <section class="jot"><h3><label for="jot26">留一句判断　<span>1 分钟</span></label></h3>
+    <p>明天要___。我保留___的感觉，把___改成___，这样能___。</p><textarea maxlength="700" rows="3" id="jot26" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day27" data-week="3">
+    <div class="eyebrow"><span>第 27 天</span><span>第 4 周　穿出个人偏好</span></div>
+    <h2>最近收藏的三套里，什么反复出现？</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>不看标题和风格标签，凭直觉选出最想穿的三套和一套只想欣赏的。找一个至少出现两次的细节。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看白衬衫多处露边"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-01.webp" alt="白衬衫多处露边"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 01 号</span>
+        <a class="caption" href="../#/look/2026-12-24-01" target="_blank" rel="noopener">白衬衫多处露边 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#3C2620"></i><i style="background-color:#FCFAF5"></i><i style="background-color:#96BFDB"></i><i style="background-color:#A35E37"></i><i style="background-color:#655348"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>冬季造型档案 · 摄影 前原哲也 · 模特 髙橋ひかる</small><a href="https://oggi.jp/7732869" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看长衬衫露出浅蓝"><img loading="lazy" decoding="async" src="../media-2026-12-21-look-07.webp" alt="长衬衫露出浅蓝"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/21 · 07 号</span>
+        <a class="caption" href="../#/look/2026-12-21-07" target="_blank" rel="noopener">长衬衫露出浅蓝 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#1B2331"></i><i style="background-color:#B8D7F0"></i><i style="background-color:#D5D7DB"></i><i style="background-color:#8AD4CC"></i></div>
+        <details class="source"><summary>Oggi.jp</summary><small>摄影 金谷章平，模特 朝比奈 彩，造型 渡辺智佳。</small><a href="https://oggi.jp/8005584" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看方夹克与宽牛仔"><img loading="lazy" decoding="async" src="../media-2026-12-13-look-06.jpg" alt="方夹克与宽牛仔"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/13 · 06 号</span>
+        <a class="caption" href="../#/look/2026-12-13-06" target="_blank" rel="noopener">方夹克与宽牛仔 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#252b31"></i><i style="background-color:#bc8559"></i><i style="background-color:#e7dfce"></i><i style="background-color:#42596b"></i></div>
+        <details class="source"><summary>ELLE Korea</summary><small>摄影 Launchmetrics Spotlight；原文标注 2026秋冬米兰时装周街拍</small><a href="https://www.elle.co.kr/article/1913429" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>个人偏好</span></summary>
+    <div class="explain"><p>个人风格可以从反复选择的细节里慢慢归纳。喜欢看、喜欢穿、出门常穿，分别记录更容易发现差异。</p><p>这三套都能看见内搭或裤装的层次。你喜欢的可能是浅色露边、宽松的裤腿，也可能只是那个短外套。回到自己的三套找证据。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>打开衣柜，找一件最常穿的衣服作验证。若它没有你刚写的特点，问问自己常穿它还有什么原因。</p></div>
+    <section class="jot"><h3><label for="jot27">留一句判断　<span>1 分钟</span></label></h3>
+    <p>我反复喜欢___，在___和___都看得到。只欣赏但少穿的是___，因为___。</p><textarea maxlength="700" rows="3" id="jot27" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article><article id="day28" data-week="3">
+    <div class="eyebrow"><span>第 28 天</span><span>第 4 周　穿出个人偏好</span></div>
+    <h2>明天穿什么？给出自己的理由。</h2>
+    <div class="prompt"><h3>先看图　<span>1 分钟</span></h3><p>选一套没读过解析的推荐，再选一套第 1 天看过的。先独立选择，给出场景、两个看得见的证据和一处调整。</p></div>
+    <aside><div class="refs"><strong>穿搭对照</strong><label class="switch"><input type="checkbox">切换黑白</label></div><div class="gallery"><figure><button class="view" type="button" aria-label="放大查看回看背心与衬衫"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-02.webp" alt="回看背心与衬衫"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 02 号</span>
+        <a class="caption" href="../#/look/2026-12-24-02" target="_blank" rel="noopener">回看背心与衬衫 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#222940"></i><i style="background-color:#CFDFF2"></i><i style="background-color:#AF785B"></i><i style="background-color:#F2EFF0"></i><i style="background-color:#1A1D25"></i></div>
+        <details class="source"><summary>CLASSY.</summary><small>秋季衬衫专题第 5 套 · 摄影 谷田政史（CaNN）</small><a href="https://classy-online.jp/fashion/564910/" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure><figure><button class="view" type="button" aria-label="放大查看再看蓝色套装与棕包"><img loading="lazy" decoding="async" src="../media-2026-12-24-look-10.jpg" alt="再看蓝色套装与棕包"><i aria-hidden="true">⤢</i></button>
+        <figcaption><span class="when">12/24 · 10 号</span>
+        <a class="caption" href="../#/look/2026-12-24-10" target="_blank" rel="noopener">再看蓝色套装与棕包 ↗</a>
+        <div class="colors" aria-hidden="true"><i style="background-color:#417CCB"></i><i style="background-color:#6FA7ED"></i><i style="background-color:#B75C22"></i><i style="background-color:#202027"></i><i style="background-color:#EBE7DD"></i></div>
+        <details class="source"><summary>ELLE Korea</summary><small>冬季运动裤专题 · 原文图片账号 @ashleyaandewiel</small><a href="https://www.elle.co.kr/article/1913331" target="_blank" rel="noopener noreferrer">参考原文 ↗</a></details></figcaption></figure></div></aside>
+    <details class="idea"><summary>想好再翻开　<span>结课 · 独立选搭</span></summary>
+    <div class="explain"><p>检验三件事。能指出具体位置吗？能预测一次改动的效果吗？能用自己的衣服验证吗？三项中最难的一项，留给下周。</p><p>比如“明天要开会，我选 02。浅领口让我先看上半身，深背心与黑鞋又有联系。我会把亮银包换成深色包，看看视线能不能留在领口。”你可以有完全不同的判断。</p></div></details>
+    <div class="try"><h3>自己试　<span>3 分钟</span></h3><p>先试穿，再读推荐解析。记一条你认同的观察和一处想保留的不同意见。把最有用的三条经验存下来，下个月拿新衣服重测。</p></div>
+    <section class="jot"><h3><label for="jot28">留一句判断　<span>1 分钟</span></label></h3>
+    <p>为了___，我选___。证据是___和___。我只改___，试完发现___。下周继续练___。</p><textarea maxlength="700" rows="3" id="jot28" placeholder="写下你看到的差别，或记下这次没看出差别。"></textarea>
+    <div class="printnote"></div></section>
+    </article>
+<div class="navline" hidden><button id="complete" aria-pressed="false">标为完成</button><div class="buttons"><button id="back">上一课</button><button id="next" class="filled">下一课 →</button></div><div id="save" role="status"></div></div>
+<div id="end" hidden>28 课都练过了。导出你的笔记，找出三个反复出现的选择。下次试衣前，先用其中一条做预测。</div>
+<footer hidden><a href="../#/?section=library" target="_blank" rel="noopener">穿搭灵感库 ↗</a><div class="buttons"><button id="export">导出笔记</button><button id="print">打印全部课程</button></div></footer>
+<noscript>当前阅读器支持顺序阅读。在浏览器里启用 JavaScript 后可选课、记录和导出笔记。</noscript></main>
+<dialog id="viewer" aria-labelledby="view-title"><div class="bar"><span id="view-title"></span><button id="close-img" autofocus>关闭 ×</button></div><img id="full" alt=""></dialog>
+<script>
+(()=>{
+const el=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s)), pages=all('article'), links=all('.chapter a'), key='wardrobe.study.202612.v1';
+let store={notes:{},done:{},last:1}, n=1;
+try{const data=JSON.parse(localStorage.getItem(key));if(data&&data.notes&&data.done)store=data}catch{}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(store));el('#save').textContent='进度与笔记仅保存在当前浏览器。请定期导出，换设备或清理缓存后可能丢失。'}catch{el('#save').textContent='此处只能临时记录。请在关闭前导出笔记。'}};
+function update(){
+ const total=pages.filter((_,i)=>store.done[i+1]).length;
+ el('#progress').textContent='已练 '+total+' / 28 课';
+ el('#complete').setAttribute('aria-pressed',String(!!store.done[n]));
+ el('#complete').textContent=store.done[n]?'✓ 已完成':'标为完成';
+ links.forEach((a,i)=>{a.classList.toggle('done',!!store.done[i+1]);if(i===n-1)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current')});
+ el('#end').hidden=total!==28;
+}
+function toggle(id,content,open){
+ el(content).hidden=!open;el(id).setAttribute('aria-expanded',String(open));
+ if(id==='#index')el(id).textContent=open?'课程目录 −':'课程目录 ＋';
+}
+function select(i,go=true){
+ n=(Number.isInteger(i)&&i>=1&&i<=28)?i:1;store.last=n;
+ toggle('#index','#menu',false);toggle('#how','#intro',false);
+ pages.forEach((p,j)=>{p.hidden=j+1!==n});
+ el('#back').disabled=n===1;el('#next').textContent=n===28?'回到目录':'下一课 →';
+ update();save();
+ if(go){if(location.hash)history.replaceState(null,'','#day'+n);window.scrollTo(0,0);el('#index').focus({preventScroll:true})}
+}
+links.forEach((a,i)=>a.addEventListener('click',ev=>{ev.preventDefault();select(i+1)}));
+pages.forEach((p,i)=>{
+ const check=p.querySelector('input'), note=p.querySelector('textarea');
+ check.addEventListener('change',()=>p.classList.toggle('mono',check.checked));
+ note.value=store.notes[i+1]||'';
+ note.addEventListener('input',()=>{store.notes[i+1]=note.value;save()});
+});
+el('#index').onclick=()=>{toggle('#index','#menu',el('#menu').hidden);toggle('#how','#intro',false)};
+el('#how').onclick=()=>{toggle('#how','#intro',el('#intro').hidden);toggle('#index','#menu',false)};
+el('#back').onclick=()=>select(n-1);
+el('#next').onclick=()=>{if(n<28)select(n+1);else{window.scrollTo(0,0);toggle('#index','#menu',true)}};
+el('#complete').onclick=()=>{store.done[n]=!store.done[n];update();save()};
+el('#export').onclick=()=>{
+ let lines=['我的穿搭观察',''];
+ pages.forEach((p,i)=>{lines.push('第 '+(i+1)+' 天　'+p.querySelector('summary span').textContent+(store.done[i+1]?'　✓':''),p.querySelector('h2').textContent,store.notes[i+1]||'（尚未记录）','')});
+ const a=document.createElement('a');a.download='穿搭观察笔记.txt';a.href=URL.createObjectURL(new Blob(['\uFEFF'+lines.join('\n')],{type:'text/plain;charset=utf-8'}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+const viewer=el('#viewer');
+all('.view').forEach(btn=>btn.addEventListener('click',()=>{
+ const pic=btn.querySelector('img');
+ el('#full').src=pic.src;el('#full').alt=pic.alt;
+ el('#view-title').textContent=pic.alt;
+ viewer.classList.toggle('mono',btn.closest('article').classList.contains('mono'));
+ if(viewer.showModal)viewer.showModal();else window.open(pic.src,'_blank','noopener');
+}));
+viewer.onclick=e=>{if(e.target===viewer||e.target===el('#full')||e.target===el('#close-img'))viewer.close()};
+let opened=[];
+window.addEventListener('beforeprint',()=>{opened=all('details').map(d=>d.open);if(viewer.open)viewer.close();pages.forEach((p,i)=>{p.querySelector('.idea').open=true;p.querySelector('.printnote').textContent=store.notes[i+1]||' '})});
+window.addEventListener('afterprint',()=>all('details').forEach((d,i)=>d.open=!!opened[i]));
+el('#print').onclick=()=>window.print();
+const dayFromHash=()=>Number(location.hash.match(/^#day([1-9]|1[0-9]|2[0-8])$/)?.[1]);
+select(dayFromHash()||store.last,false);
+window.addEventListener('hashchange',()=>{if(dayFromHash())select(dayFromHash())});
+for(const node of all('#tools,.navline,footer'))node.hidden=false;
+})();
+</script></body></html>
