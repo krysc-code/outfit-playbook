@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - index.html
+      - study/index.html
       - 'media-*'
       - sync-status.json
       - .github/workflows/pages.yml
@@ -49,6 +50,11 @@ jobs:
               if len(data) != expected['bytes'] or hashlib.sha256(data).hexdigest() != expected['sha256']:
                   raise SystemExit(f'File does not match sync-status.json: {name}')
               shutil.copy2(source, output / name)
+          # The independent workbook reuses the same verified look images.
+          study = root / 'study' / 'index.html'
+          if study.is_file():
+              (output / 'study').mkdir(exist_ok=True)
+              shutil.copy2(study, output / 'study' / 'index.html')
           referenced = set(re.findall(media_pattern, (root / 'index.html').read_text()))
           if not referenced.issubset(set(media)):
               raise SystemExit('The page references images missing from the manifest')
