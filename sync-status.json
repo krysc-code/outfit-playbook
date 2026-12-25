@@ -4,7 +4,7 @@
   "visibility": "public",
   "siteUrl": "https://krysc-code.github.io/outfit-playbook/",
   "publishing": "github-pages-actions",
-  "preparedAt": "2026-12-24T03:54:22.467Z",
+  "preparedAt": "2026-12-25T03:25:32.829Z",
   "latestIssue": "2026-12-24",
   "issueDates": [
     "2026-12-10",
@@ -30,16 +30,16 @@
       "bytes": 3290
     },
     "README.md": {
-      "sha256": "593e53f78d9c6f86818d83a25d773e3b0e38a4c693e3720da71f03c5cd634c00",
-      "bytes": 5007
+      "sha256": "1717a4c612546c8fff95f4b9f727e3fd7af54b8d3b877aecc54ae358ec439442",
+      "bytes": 5539
     },
     "WORKBUDDY.md": {
       "sha256": "8ed49cf3434dec7f7714586dfce0cdce8f4fce9cc703c456470ce9a95cc6b04a",
       "bytes": 2154
     },
     "index.html": {
-      "sha256": "c9a4b630fb965528546c1a5e7b1cbcff1545bf966f1cc84e5813472aec25bc93",
-      "bytes": 737279
+      "sha256": "e153d404e49d7bd7fd310a04bca256aa7d3a1445d4a85277e8f8f2ca274f57b9",
+      "bytes": 825579
     },
     "media-2026-12-10-completed.png": {
       "sha256": "e6bc4d12643f5b13b74ba6f575bb5ccdec7e7c087190b8ac7400298f9ef10861",
@@ -646,8 +646,8 @@
       "bytes": 230545
     },
     "outfit-source.zip": {
-      "sha256": "b24f5b196d8c833afe82f6f5a6be98d83fcea0637b9b14f577f195316ba5129d",
-      "bytes": 273445
+      "sha256": "eddf0a54f69a0500e939fc87b82689999e65d08559ce6a27b1ccabbdb03d73d5",
+      "bytes": 310792
     }
   }
 }

@@ -6,6 +6,10 @@
 
 无需下载或登录，点击上面的入口即可打开网页。
 
+[审美练习簿](https://krysc-code.github.io/outfit-playbook/#/study) · [28 课目录](https://krysc-code.github.io/outfit-playbook/#/study/catalog) · [学习记录](https://krysc-code.github.io/outfit-playbook/#/study/records)
+
+首页的今日课程从未完成的第一课开始，完成后当天保留该课，次日再推荐下一课。可随时从目录跳课，按浏览器当地日期计算。学习笔记与进度只存在当前浏览器，请定期在学习记录里导出。原 /study/ 链接和二维码仍可用。
+
 [![网站发布状态](https://github.com/krysc-code/outfit-playbook/actions/workflows/pages.yml/badge.svg)](https://github.com/krysc-code/outfit-playbook/actions/workflows/pages.yml)
 
 [灵感库](https://krysc-code.github.io/outfit-playbook/#/?section=library) · [只看喜欢](https://krysc-code.github.io/outfit-playbook/#/?liked=1&section=library) · [金句收藏夹](https://krysc-code.github.io/outfit-playbook/#/saved) · [牛仔裤灵感](https://krysc-code.github.io/outfit-playbook/#/?item=%E7%89%9B%E4%BB%94%E8%A3%A4&section=library) · [往期海报](https://krysc-code.github.io/outfit-playbook/#/?section=archive)
