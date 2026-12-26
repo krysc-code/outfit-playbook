@@ -4,8 +4,8 @@
   "visibility": "public",
   "siteUrl": "https://krysc-code.github.io/outfit-playbook/",
   "publishing": "github-pages-actions",
-  "preparedAt": "2026-12-25T08:49:27.124Z",
-  "latestIssue": "2026-12-25",
+  "preparedAt": "2026-12-26T03:49:39.719Z",
+  "latestIssue": "2026-12-26",
   "issueDates": [
     "2026-12-10",
     "2026-12-11",
@@ -22,13 +22,14 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
-  "lookCount": 160,
+  "lookCount": 170,
   "files": {
     "CONTENT_GUIDE.md": {
-      "sha256": "70323ba9135a80d7e6791b76e70878ad1ad40fdf6864bee69495aad3db3452b0",
-      "bytes": 3915
+      "sha256": "c11618f38b2b1a06f3710abb3c8ce19ec9625d90ec2c7a35373c8f4d096c75ee",
+      "bytes": 4684
     },
     "README.md": {
       "sha256": "1717a4c612546c8fff95f4b9f727e3fd7af54b8d3b877aecc54ae358ec439442",
@@ -39,8 +40,8 @@
       "bytes": 2154
     },
     "index.html": {
-      "sha256": "3525f7da1b8d37c63f4c140157485bbafff0c74085594d33c7eb3724e382c275",
-      "bytes": 856414
+      "sha256": "628940f4f5c7454a28cf9244afe9f86318ff7822919f32215bdf0e773bae7ffa",
+      "bytes": 889834
     },
     "media-2026-12-10-completed.png": {
       "sha256": "e6bc4d12643f5b13b74ba6f575bb5ccdec7e7c087190b8ac7400298f9ef10861",
@@ -686,9 +687,49 @@
       "sha256": "3ad61ddc623928a36a0f3f721f02270ffee6442523180e229d9390c5dfeaa93f",
       "bytes": 123099
     },
+    "media-2026-12-26-look-01.webp": {
+      "sha256": "6e8dc3d999aeab7bd4a9dc0b1c1c5e27c5e819beb1a3a32a1dfe17216bab83f0",
+      "bytes": 73970
+    },
+    "media-2026-12-26-look-02.webp": {
+      "sha256": "a28c97bdfd5c197a46aab5e95bc3ccce62feac08c4190b2e0311a72d238839a0",
+      "bytes": 38138
+    },
+    "media-2026-12-26-look-03.jpg": {
+      "sha256": "2995aa88d1bb4848f8fd8b6ff9ed408aac54fccd824941d154698ab69a15e546",
+      "bytes": 91483
+    },
+    "media-2026-12-26-look-04.jpg": {
+      "sha256": "db7236afc8783add7ab374904229417941cf4edea0200cfa7f055bc1cd4d6ebf",
+      "bytes": 47390
+    },
+    "media-2026-12-26-look-05.webp": {
+      "sha256": "43c2f68d4556f51aebaac323d894e75bb30ebd8b871843e5ba3fc88128be88a4",
+      "bytes": 56582
+    },
+    "media-2026-12-26-look-06.webp": {
+      "sha256": "9b117f2c2fb9170f9be4975a14f10c1f6d59dfb9a3099b3a427e403f7939a8b2",
+      "bytes": 175630
+    },
+    "media-2026-12-26-look-07.webp": {
+      "sha256": "fd8065ac4b1bd07c32e1b6055a7aabcf1935349fc9c42d3c8eeeaf128374e027",
+      "bytes": 17758
+    },
+    "media-2026-12-26-look-08.webp": {
+      "sha256": "857bfbaadd72007c949768107159fbc60b28a10e1b2637918ef658f1508f0a00",
+      "bytes": 50822
+    },
+    "media-2026-12-26-look-09.webp": {
+      "sha256": "8eb53f1fe0e9e6d358f03e9f351eeb00efc8f2bb2c1f02aeb02b832381609a45",
+      "bytes": 35558
+    },
+    "media-2026-12-26-look-10.webp": {
+      "sha256": "4beb4de66f8f34e0d3aebace4f750b2a679dbcf7e842b1ad84b80cf132d9bc0e",
+      "bytes": 30470
+    },
     "outfit-source.zip": {
-      "sha256": "80152aa38559932950db1c1b9bc017e11e4c2460537e158c9d4fde8420b21cc3",
-      "bytes": 325623
+      "sha256": "e42783ada7bd92d885c957329f880e5225cd419c471f3c1d117c60ae8979cfd3",
+      "bytes": 340808
     }
   }
 }
