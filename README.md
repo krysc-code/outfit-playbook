@@ -6,7 +6,9 @@
 
 无需下载或登录，点击上面的入口即可打开网页。
 
-[审美练习簿](https://krysc-code.github.io/outfit-playbook/#/study) · [28 课目录](https://krysc-code.github.io/outfit-playbook/#/study/catalog) · [学习记录](https://krysc-code.github.io/outfit-playbook/#/study/records)
+[审美练习簿](https://krysc-code.github.io/outfit-playbook/#/study) · [28 课目录](https://krysc-code.github.io/outfit-playbook/#/study/catalog) · [学习记录](https://krysc-code.github.io/outfit-playbook/#/study/records) · [配色试衣间](https://krysc-code.github.io/outfit-playbook/#/study/palette)
+
+配色试衣间支持 A/B 两套穿搭对照。点单品换款式，用色盘或色相、彩度、明度滑杆调色，可切到色卡或黑白视图。点星标收藏整套款式和颜色，打开「配色收藏」可放回 A 或 B 继续改。草稿和收藏仅保存在当前浏览器，可以下载配色图留存。
 
 首页的今日课程从未完成的第一课开始，完成后当天保留该课，次日再推荐下一课。可随时从目录跳课，按浏览器当地日期计算。学习笔记与进度只存在当前浏览器，请定期在学习记录里导出。原 /study/ 链接和二维码仍可用。
 
