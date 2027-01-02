@@ -4,8 +4,8 @@
   "visibility": "public",
   "siteUrl": "https://krysc-code.github.io/outfit-playbook/",
   "publishing": "github-pages-actions",
-  "preparedAt": "2026-12-30T10:15:59.748Z",
-  "latestIssue": "2026-12-30",
+  "preparedAt": "2027-01-02T04:35:03.038Z",
+  "latestIssue": "2027-01-02",
   "issueDates": [
     "2026-12-10",
     "2026-12-11",
@@ -27,9 +27,12 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
   ],
-  "lookCount": 210,
+  "lookCount": 240,
   "files": {
     "CONTENT_GUIDE.md": {
       "sha256": "340ee91d0ec2130c4e198d8533a38dd588e25224e3f962c5e55c213c6afdb4de",
@@ -44,8 +47,8 @@
       "bytes": 2154
     },
     "index.html": {
-      "sha256": "8ce9a6fc985d0e7e360855622bd5777e4d1182a20244235919ba0809ea01d0c3",
-      "bytes": 1410319
+      "sha256": "374b40670bea4ad30cc26933888d97b30bb5e081a9651e1faff518b700c49ab2",
+      "bytes": 1478075
     },
     "media-2026-12-10-completed.png": {
       "sha256": "e6bc4d12643f5b13b74ba6f575bb5ccdec7e7c087190b8ac7400298f9ef10861",
@@ -891,9 +894,129 @@
       "sha256": "2b6bab066ae0047a95c3ce127554ac2ff32ada0d81602a47cbfc8e0376df69ec",
       "bytes": 17454
     },
+    "media-2026-12-31-guide-02.png": {
+      "sha256": "ea0496a0db582448fec43b7a5b43783ddd0986fd661bad28f29ff7a9303c6dfb",
+      "bytes": 199927
+    },
+    "media-2026-12-31-look-01.webp": {
+      "sha256": "186aac45f147808d3025575af8b65e1626f37f51e55a3e12b668dd60e7e6c59a",
+      "bytes": 35668
+    },
+    "media-2026-12-31-look-03.webp": {
+      "sha256": "4da31462e03764372b75ee07e31afc36d0c23cfb4dd3d2f3949a3d3fced1fea3",
+      "bytes": 47792
+    },
+    "media-2026-12-31-look-04.webp": {
+      "sha256": "f0cc1e00e1313efec35ee39af19515625013123fac0538e067a9db71b680ce6d",
+      "bytes": 62884
+    },
+    "media-2026-12-31-look-05.webp": {
+      "sha256": "36abe69de5e3f759d252bb432619edec421454ea237874ff66bdd55a5ac31d03",
+      "bytes": 108734
+    },
+    "media-2026-12-31-look-06.webp": {
+      "sha256": "bb6ddbc59b2cdfd8e9daa6f5be003ebdb1ea4fb004d3a2ccb2c3e648e2e51fe5",
+      "bytes": 91396
+    },
+    "media-2026-12-31-look-07.webp": {
+      "sha256": "e2d6f2cbde83dcb887a291c9dd2fc243feab60c0fe67047fcac0fad59b174274",
+      "bytes": 38092
+    },
+    "media-2026-12-31-look-08.webp": {
+      "sha256": "d9ad427e4b82e9cd727be41ad3a888e4fa70d7d697cec217d38f19e9c3c36f45",
+      "bytes": 57880
+    },
+    "media-2026-12-31-look-09.webp": {
+      "sha256": "b2e9063a67e90dae4a4e8059cf4f6178fab98ce623529d3e73330e1f9331fbcb",
+      "bytes": 201126
+    },
+    "media-2026-12-31-look-10.webp": {
+      "sha256": "674485422867261e1737bfb6273dcd81d45bafe7d85961ba82249eb3222983f7",
+      "bytes": 61956
+    },
+    "media-2027-01-01-guide-02.png": {
+      "sha256": "1b1a5975ff9fdf7f342e7c2b069a9f14d20bf3878ef24adbaf7eeddd28e0865e",
+      "bytes": 299838
+    },
+    "media-2027-01-01-look-01.webp": {
+      "sha256": "43afbd006b8b19ae6639513c7d3c56f495a5826fcdf71d3140752e57f10879a3",
+      "bytes": 33810
+    },
+    "media-2027-01-01-look-03.jpg": {
+      "sha256": "b67a3e6aab4044bbd4a03e0d5fa7b7096c82020ca0ce168977f88b0398aec79d",
+      "bytes": 190211
+    },
+    "media-2027-01-01-look-04.webp": {
+      "sha256": "77f4f6e486b49ebca1c4ecee1dd2a102001261904b9672835b34a646bf3ca1cc",
+      "bytes": 169142
+    },
+    "media-2027-01-01-look-05.webp": {
+      "sha256": "f19d935b603bc7278d965c5faa1bc5f260aa1779c1c2b227bbda9dbd4494caeb",
+      "bytes": 89028
+    },
+    "media-2027-01-01-look-06.webp": {
+      "sha256": "2e552c9d475573866790a6481062e4e79453b9426d418a13c3f9709c5e2706a1",
+      "bytes": 169974
+    },
+    "media-2027-01-01-look-07.webp": {
+      "sha256": "2540ea8828bd5f2290f8ebaa7b4460406604c50bd68252a453be501b3d1a228f",
+      "bytes": 18198
+    },
+    "media-2027-01-01-look-08.webp": {
+      "sha256": "dcd98d31770f6a53abaf92d098ebd6dc9e4dd094d0a19022e41009b736a5ba99",
+      "bytes": 196716
+    },
+    "media-2027-01-01-look-09.webp": {
+      "sha256": "afba0cd9ea20d50e1eda6be069a6266759607706b86b1a0b51ffc618771f7478",
+      "bytes": 14368
+    },
+    "media-2027-01-01-look-10.webp": {
+      "sha256": "2923b47f24328a8e03564b15ca2447cad0e7d0e0e454d81897b3ed4f24fd4347",
+      "bytes": 107192
+    },
+    "media-2027-01-02-look-01.webp": {
+      "sha256": "c5ac7525a8d1e918c6f5b1a564165ba377cccc5c91a3ec6d3777fbb7608cced1",
+      "bytes": 234064
+    },
+    "media-2027-01-02-look-02.webp": {
+      "sha256": "dac3342349f94855a960040cd36ef8eef0891a1ad4e67ef59d7db79fb610a1cd",
+      "bytes": 25962
+    },
+    "media-2027-01-02-look-03.webp": {
+      "sha256": "fc8153f812d0a4e8b4ac675b8a7b4b448737fe2ee6af4883dea19a2755d06e19",
+      "bytes": 242302
+    },
+    "media-2027-01-02-look-04.webp": {
+      "sha256": "f7378d81701aed4e0f85d027b47ff7794ac9b9d2fa5914915726a5ac36a70ee6",
+      "bytes": 27836
+    },
+    "media-2027-01-02-look-05.webp": {
+      "sha256": "e179091f6e49c07e2ed0aa2960dddb81acabec66b6d20803b0ea4c1e680e3414",
+      "bytes": 177382
+    },
+    "media-2027-01-02-look-06.webp": {
+      "sha256": "85585ce75eb6e57f224e138996a457b77a60fc79a1320bcbec63cdaaaa90b1a1",
+      "bytes": 399408
+    },
+    "media-2027-01-02-look-07.webp": {
+      "sha256": "cfb9b2c18a4fb793315e08213882c9fb570821be04ac45ae25b69eebd1771629",
+      "bytes": 55710
+    },
+    "media-2027-01-02-look-08.webp": {
+      "sha256": "453964b45cfdf75130e71e3b6f049900fb19bc62404fe6c1d1dde8e59fb175be",
+      "bytes": 59930
+    },
+    "media-2027-01-02-look-09.webp": {
+      "sha256": "b78f1539b2f6c7defe4b031b01cf4032de3531e7ffe884ff50718c912fabb94c",
+      "bytes": 113044
+    },
+    "media-2027-01-02-look-10.webp": {
+      "sha256": "60015f46107619e9c0a53a9fc01438c3ee62cd8d4027392efaffac7f4c780e59",
+      "bytes": 19068
+    },
     "outfit-source.zip": {
-      "sha256": "337001d84cb92e25a2ab7834760a29a6c061e954c8ba9d35ffafa18eb3122b7a",
-      "bytes": 680597
+      "sha256": "4b6328d6080b0ccb835f887e41b72c6f8b2f70b884ae5f9b1b86fcd74a45f6e4",
+      "bytes": 712274
     }
   }
 }
